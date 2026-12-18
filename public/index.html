@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; base-uri 'none'; form-action 'none'">
+<title>StatCoach · 统计刷题</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><div class="wrap head">
+  <a class="logo" href="#practice" data-action="practice" aria-label="回到练习台"><svg width="34" height="34" viewBox="0 0 36 36" fill="none"><rect width="36" height="36" rx="10" fill="#0b483d"/><path d="M9 27v-4m6 4V16m6 11V16m6 11v-4" stroke="#6aa48e" stroke-width="3"/><path d="M4 23C12 23 11 9 18 9S24 23 32 23" stroke="#d5f78a" stroke-width="2.6" stroke-linecap="round"/></svg>StatCoach</a>
+  <nav id="nav"></nav><div id="tools"></div>
+</div></header>
+<main class="wrap" id="app"><p class="muted">正在读取本机题库…</p></main>
+<dialog id="panel"></dialog><div id="toast" role="status" hidden></div>
+<script type="module" src="app.js"></script>
+</body>
+</html>
