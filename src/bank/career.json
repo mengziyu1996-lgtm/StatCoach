@@ -179,8 +179,8 @@
     "id": "career-12",
     "topic": "SQL・データベース",
     "level": 2,
-    "ja": "列 amount の値が 100, NULL, 200, 100 の4行。SELECT COUNT(*), COUNT(amount), COUNT(DISTINCT amount) の結果は？",
-    "zh": "amount 列共4行，依次为 100、NULL、200、100。SELECT COUNT(*), COUNT(amount), COUNT(DISTINCT amount) 的结果是什么？",
+    "ja": "表 t の列 amount の値が 100, NULL, 200, 100 の4行。SELECT COUNT(*), COUNT(amount), COUNT(DISTINCT amount) FROM t の結果は？",
+    "zh": "表 t 的 amount 列共4行，依次为 100、NULL、200、100。SELECT COUNT(*), COUNT(amount), COUNT(DISTINCT amount) FROM t 的结果是什么？",
     "choices": [
       "4, 3, 2",
       "4, 4, 3",

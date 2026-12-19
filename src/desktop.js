@@ -40,7 +40,7 @@ export function startDesktop({
     }
     if (active.has(id)) return; // Never start a duplicate or settle the original twice.
     if (active.size >= 16) return fail(id, '请求过多，请稍后重试。');
-    if (['tutor','generate'].includes(path) && [...active.values()].some(a=>['tutor','generate'].includes(a.path)))
+    if (['tutor','generate','verify'].includes(path) && [...active.values()].some(a=>['tutor','generate','verify'].includes(a.path)))
       return fail(id, '已有请求在进行中，请稍候。');
     const controller = new AbortController();
     const { signal } = controller;

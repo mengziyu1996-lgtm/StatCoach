@@ -65,7 +65,8 @@ export function summary(state,today){
       if(c.n || c.star)book.push({id:q.id,stage,topic:q.topic,zh:q.zh.slice(0,115),ja:q.ja.slice(0,115),...c});
     }
   }
-  return {prefs,stats,tracks,book,today,streak,
+  return {prefs,stats,tracks,book,today,streak,weeklyDue:!!state.weekly &&
+    !(Date.parse(state.report?.checkedAt) > Date.now()-7*86400000),
     days:Object.fromEntries(Object.keys(days).map(d=>[d,dayStats(state,d)])),
     checkins:Object.values(days).filter(d=>d.checked).length, daily:dayStats(state,today)};
 }
@@ -145,16 +146,20 @@ export function view(s,today) {
     ...(graded?{answer,why,ok:session.pick===answer}:{})},
     chat:(s.chats[q.id]||[]).filter(x=>graded||x.token===session.token)};
 }
+export function recordAttempt(s,id,correct,today){
+  const row=s.days[today]??={ids:[],attempts:0,hits:0};
+  const first=!row.ids.includes(id);
+  if(first)row.ids.push(id);
+  row.attempts++;row.hits+=Number(correct);
+  checkGoal(s,today);
+  return first;
+}
 export function grade(s,d,today) {
   const {session,q}=current(s,d.token);
   must(session.pick===undefined,'这题已经提交过了。');
   must([0,1,2,3].includes(d.pick),'请选 A、B、C 或 D。');
   const c=s.cards[q.id]??={}, correct=d.pick===q.answer;
-  const row=s.days[today]??={ids:[],attempts:0,hits:0};
-  const first=!row.ids.includes(q.id);
-  if(first)row.ids.push(q.id);
-  row.attempts++;row.hits+=Number(correct);
-  checkGoal(s,today);
+  const first=recordAttempt(s,q.id,correct,today);
   c.n=(c.n||0)+1;c.hits=(c.hits||0)+Number(correct);
   c.at=Date.now();c.lastOK=correct;c.pick=d.pick;c.wrong=!correct;
   c.run=correct?Math.min(7,(c.run||0)+Number(first||!c.run)):0;

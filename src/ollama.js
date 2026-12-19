@@ -16,6 +16,7 @@ const formats = {
     answer: {type: 'integer', enum:[0,1,2,3]}, hint: text, why: text,
   }),
   tutor: object({reply: text}),
+  verify: object({answer:{type:'integer',enum:[-1,0,1,2,3]},reply:text}),
 };
 
 const offline = () =>

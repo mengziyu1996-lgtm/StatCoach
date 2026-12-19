@@ -15,7 +15,7 @@ using Microsoft.Web.WebView2.WinForms;
 
 [assembly: AssemblyTitle("StatCoach · 统计刷题")]
 [assembly: AssemblyProduct("StatCoach")]
-[assembly: AssemblyVersion("1.1.0.0")]
+[assembly: AssemblyVersion("1.2.0.0")]
 
 internal static class Program
 {
@@ -25,7 +25,7 @@ internal static class Program
 #if STATCOACH_TEST
     const string Instance = @"Local\StatCoachWindow_B94AE325_Test";
 #else
-    const string Instance = @"Local\StatCoachWindow_B94AE325";
+    const string Instance = @"Local\StatCoachWindow_B94AE325_1_2";
 #endif
     [STAThread]
     public static void Main()
@@ -208,6 +208,11 @@ internal sealed partial class StatCoachWindow : Form
     {
         return uri == Home || (uri != null && uri.StartsWith(Home + "#", StringComparison.Ordinal));
     }
+    private static readonly string[] StudySites={
+        "books.jitsumu.co.jp", "www.toukei-kentei.jp", "www.datascientist.or.jp",
+        "www.tokyo-tosho.co.jp", "gihyo.jp", "bellcurve.jp", "www.gakujutsu.co.jp",
+        "www.yondemill.jp", "impress.tameshiyo.me", "book.impress.co.jp", "github.com"
+    };
     private void Configure(CoreWebView2 core)
     {
         core.SetVirtualHostNameToFolderMapping(Host, Path.Combine(Program.Root,"public"),CoreWebView2HostResourceAccessKind.Deny);
@@ -220,7 +225,17 @@ internal sealed partial class StatCoachWindow : Form
         core.Settings.IsWebMessageEnabled=true;
         core.Settings.IsBuiltInErrorPageEnabled=false;
         core.NavigationStarting+=(s,e)=>{if(!IsHome(e.Uri))e.Cancel=true;};
-        core.NewWindowRequested+=(s,e)=>{e.Handled=true;};
+        core.NewWindowRequested+=(s,e)=>{
+            e.Handled=true;
+            Uri url;
+            if (!e.IsUserInitiated || !IsHome(core.Source) ||
+                !Uri.TryCreate(e.Uri,UriKind.Absolute,out url) || url.Scheme!="https" ||
+                !url.IsDefaultPort || url.UserInfo!="" || Array.IndexOf(StudySites,url.Host)<0) return;
+            try { Process.Start(new ProcessStartInfo(url.AbsoluteUri){UseShellExecute=true}); }
+            catch (System.ComponentModel.Win32Exception) {
+                MessageBox.Show(this,"请在 Windows 设置默认浏览器后重试。","StatCoach");
+            }
+        };
         core.PermissionRequested+=(s,e)=>{e.State=CoreWebView2PermissionState.Deny;};
         core.WebMessageReceived+=(s,e)=>{
             if(!IsHome(e.Source)||!IsHome(core.Source))return;

@@ -27,6 +27,16 @@ internal sealed partial class StatCoachWindow
                     text: document.body.innerText.slice(0, 2000)
                 })");
                 File.WriteAllText(Path.Combine(Program.Data, "result.txt"), page);
+                await core.ExecuteScriptAsync("document.querySelector('[data-action=materials]').click()");
+                for (int tries=0; tries<35; tries++) {
+                    await Task.Delay(120);
+                    if (await core.ExecuteScriptAsync("!!document.querySelector('.refGrid')") == "true") break;
+                }
+                var check = await core.ExecuteScriptAsync("({count:document.querySelectorAll('.refNo').length,external:document.querySelector('.refLinks a').href,step:document.querySelector('.refTask small').innerText,auto:!!document.querySelector('.refPick')})");
+                File.WriteAllText(Path.Combine(Program.Data, "materials.txt"),check);
+                if(check=="null") throw new InvalidOperationException("Study material view unavailable.");
+                using (var file = File.Create(Path.Combine(Program.Data, "materials.png")))
+                    await core.CapturePreviewAsync(CoreWebView2CapturePreviewImageFormat.Png, file);
                 if (worker.HasExited) throw new InvalidOperationException("Node.js exited before the screenshot.");
                 Close();
             }

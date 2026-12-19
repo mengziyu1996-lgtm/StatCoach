@@ -1,0 +1,50 @@
+.refShelf{--hint:#566e64;color:var(--deep)}
+.refShelf a{font-weight:600;color:var(--green);text-decoration:none;font-size:13px}
+.refShelf a:hover{text-decoration:underline}
+.refTitle,.refTabs,.refRow,.refResult{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.refTitle span,.refRow span,.refPane>p,.refUpdates p{color:var(--hint);font-size:13px}
+.refTabs{gap:4px;margin:16px 0 20px;padding:4px;background:#e5ebe3;border-radius:12px;width:fit-content}
+.refTabs button{padding:8px 17px;font-weight:600;color:var(--hint)}
+.refTabs button.active{background:var(--pine);color:white;border-radius:9px}
+.refTabs button:not(.active):hover{background:#fff8}
+.refLayout{display:grid;grid-template-columns:minmax(260px,30%) minmax(0,1fr);align-items:start;gap:20px}
+.refList{padding:8px;overflow-y:auto;max-height:max(460px,calc(100vh - 248px));scrollbar-width:thin;scrollbar-color:#c2d5cb transparent}
+.refEntry{display:grid;text-align:left;width:100%;gap:5px;justify-content:stretch;border:1px solid transparent;padding:13px 15px;border-radius:12px}
+.refEntry:hover{background:#f5f8f4}
+.refEntry.chosen{background:var(--pale);border-color:#c2ddce}
+.refEntry>span{display:flex;justify-content:space-between}
+.refEntry b{font-size:14px;font-weight:600}
+.refEntry em{font:inherit;width:fit-content;font-size:12px;color:#895422}
+.refEntry em.free,.refEntry.chosen b,.refEntry.chosen small{color:var(--green)}
+.refDivide{font-size:13px;color:var(--muted);border-top:1px solid var(--line);margin:9px 15px 0;padding:15px 0 5px}
+.refPane{padding:24px 28px}
+.refPane h2{margin:12px 0 7px;letter-spacing:-.35px}
+.refTags b{font-size:12px;padding:4px 9px;background:var(--pale);border-radius:6px;color:var(--green)}
+.refTags a,.refTask .refRow small,.refSub button,.refUpdates .outline:first-of-type{margin-left:auto}
+.refLinks{margin:10px 0 0;gap:20px}
+.refTask{background:#f5f8f4;border-radius:13px;padding:18px 20px;margin:20px 0}
+.refTask>small{display:block;margin-top:10px}
+.refPrompt{margin:6px 0 15px}
+.refTask .refGo{display:inline-flex;align-items:center;background:var(--green);color:white;padding:7px 14px;border-radius:8px}
+.refTask .refPick{width:40px;height:40px;background:white;border:1px solid #ccd8d0;border-radius:10px;font-weight:600;font-size:16px}
+.refTask .refPick:hover,.refNo:hover{border-color:var(--green)}
+.refTask .refPick.picked,.refGrid button.at{background:var(--pine);color:white;border-color:var(--pine)}
+.refTask .primary{min-width:106px;margin-left:auto}
+.refTask .primary:first-child{margin-left:0}
+.refTask input{padding:8px 12px;min-height:40px;width:min(230px,100%);background:white;border:1px solid #cadacf;border-radius:10px}
+.refSub{margin-bottom:10px}
+.refInfo{margin-top:17px;font-size:12px;color:var(--muted);overflow-wrap:anywhere}.refInfo summary{cursor:pointer}.refInfo p{margin-top:6px}
+.refGrid .refNo{font-size:12px;min-width:0}
+.refGrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(54px,1fr));gap:6px}
+.refNo{font-size:13px;border:1px solid var(--line);height:32px;border-radius:7px;white-space:nowrap}
+.refNo.good{background:#e0f1e5;color:var(--green)}.refNo.bad{background:#ffefe5;color:#a84722}
+.refResult b{color:var(--green)}.refResult.bad b{color:#b55431}
+.refUpdates{padding:16px 24px;font-size:13px}.refUpdates .refRow{gap:10px}
+.refUpdates .outline,.refUpdates .light{min-height:32px;padding:0 12px}
+.refUpdates .refRow button:nth-of-type(2){margin-left:auto}
+.refUpdates p{margin-top:13px}
+.refReport{display:grid;grid-template-columns:1fr 78px 1.5fr;gap:10px;border-top:1px solid var(--line);margin-top:12px;padding-top:10px}
+.refReport b{font-weight:500;color:var(--muted)}.refReport .changed,.refReport .failed{color:#ae4a18}
+@media(max-width:1080px){.refTask .refRow{gap:8px}.refPane,.refUpdates{padding:18px}.refLayout{gap:14px}.head nav{gap:14px}}
+@media(max-width:870px){.refLayout{grid-template-columns:minmax(0,1fr)}.refList{display:flex;overflow-x:auto;overflow-y:hidden;max-height:none;gap:8px}.refEntry{min-width:230px;align-content:start;padding:10px}.refDivide{display:none}.refTabs button{padding:6px 12px}.head nav{gap:10px}}
+@media(max-width:540px){.refTitle,.refRow{gap:8px}.refTask{padding:13px}.refReport{grid-template-columns:1fr auto}.refReport span{grid-column:1/-1}.refTask .refPick{width:34px;height:34px}.refUpdates .refRow button:nth-of-type(2){margin-left:0}.head nav{gap:5px}.head nav button{font-size:12px}.refTabs button{font-size:12px;padding:6px 8px}}

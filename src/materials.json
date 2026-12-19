@@ -1,0 +1,2907 @@
+[
+  {
+    "id": "base-past-202106",
+    "stage": "base",
+    "kind": "past",
+    "title": "統計検定2級 · 2021年6月20日（PBT）",
+    "url": "https://books.jitsumu.co.jp/book/b590884.html",
+    "sourceUrl": "https://www.toukei-kentei.jp/preparation/books/",
+    "note": "官方问题集［2018～2021年］，ISBN 9784788925557。按原卷 22 个大题、35 个选择题答题格排列。需自备问题集，链接打开出版社书目页。 题号依据考方当年公布的答案表存档。旧网址已失效，请以原书及勘误为准。",
+    "issuer": "一般財団法人統計質保証推進協会",
+    "items": [
+      {
+        "no": "1",
+        "topic": "选择题 · 解答 1",
+        "answerNo": "1",
+        "options": 5
+      },
+      {
+        "no": "2",
+        "topic": "选择题 · 解答 2",
+        "answerNo": "2",
+        "options": 5
+      },
+      {
+        "no": "3",
+        "topic": "选择题 · 解答 3",
+        "answerNo": "3",
+        "options": 5
+      },
+      {
+        "no": "4〔1〕",
+        "topic": "选择题 · 解答 4",
+        "answerNo": "4",
+        "options": 5
+      },
+      {
+        "no": "4〔2〕",
+        "topic": "选择题 · 解答 5",
+        "answerNo": "5",
+        "options": 5
+      },
+      {
+        "no": "5〔1〕",
+        "topic": "选择题 · 解答 6",
+        "answerNo": "6",
+        "options": 5
+      },
+      {
+        "no": "5〔2〕",
+        "topic": "选择题 · 解答 7",
+        "answerNo": "7",
+        "options": 5
+      },
+      {
+        "no": "6",
+        "topic": "选择题 · 解答 8",
+        "answerNo": "8",
+        "options": 5
+      },
+      {
+        "no": "7",
+        "topic": "选择题 · 解答 9",
+        "answerNo": "9",
+        "options": 5
+      },
+      {
+        "no": "8",
+        "topic": "选择题 · 解答 10",
+        "answerNo": "10",
+        "options": 5
+      },
+      {
+        "no": "9",
+        "topic": "选择题 · 解答 11",
+        "answerNo": "11",
+        "options": 5
+      },
+      {
+        "no": "10",
+        "topic": "选择题 · 解答 12",
+        "answerNo": "12",
+        "options": 5
+      },
+      {
+        "no": "11〔1〕",
+        "topic": "选择题 · 解答 13",
+        "answerNo": "13",
+        "options": 5
+      },
+      {
+        "no": "11〔2〕",
+        "topic": "选择题 · 解答 14",
+        "answerNo": "14",
+        "options": 5
+      },
+      {
+        "no": "12〔1〕",
+        "topic": "选择题 · 解答 15",
+        "answerNo": "15",
+        "options": 5
+      },
+      {
+        "no": "12〔2〕",
+        "topic": "选择题 · 解答 16",
+        "answerNo": "16",
+        "options": 5
+      },
+      {
+        "no": "13",
+        "topic": "选择题 · 解答 17",
+        "answerNo": "17",
+        "options": 5
+      },
+      {
+        "no": "14〔1〕",
+        "topic": "选择题 · 解答 18",
+        "answerNo": "18",
+        "options": 5
+      },
+      {
+        "no": "14〔2〕",
+        "topic": "选择题 · 解答 19",
+        "answerNo": "19",
+        "options": 5
+      },
+      {
+        "no": "15〔1〕",
+        "topic": "选择题 · 解答 20",
+        "answerNo": "20",
+        "options": 5
+      },
+      {
+        "no": "15〔2〕",
+        "topic": "选择题 · 解答 21",
+        "answerNo": "21",
+        "options": 5
+      },
+      {
+        "no": "16〔1〕",
+        "topic": "选择题 · 解答 22",
+        "answerNo": "22",
+        "options": 5
+      },
+      {
+        "no": "16〔2〕",
+        "topic": "选择题 · 解答 23",
+        "answerNo": "23",
+        "options": 5
+      },
+      {
+        "no": "17〔1〕",
+        "topic": "选择题 · 解答 24",
+        "answerNo": "24",
+        "options": 5
+      },
+      {
+        "no": "17〔2〕",
+        "topic": "选择题 · 解答 25",
+        "answerNo": "25",
+        "options": 5
+      },
+      {
+        "no": "18",
+        "topic": "选择题 · 解答 26",
+        "answerNo": "26",
+        "options": 5
+      },
+      {
+        "no": "19",
+        "topic": "选择题 · 解答 27",
+        "answerNo": "27",
+        "options": 5
+      },
+      {
+        "no": "20〔1〕",
+        "topic": "选择题 · 解答 28",
+        "answerNo": "28",
+        "options": 5
+      },
+      {
+        "no": "20〔2〕",
+        "topic": "选择题 · 解答 29",
+        "answerNo": "29",
+        "options": 5
+      },
+      {
+        "no": "21〔1〕",
+        "topic": "选择题 · 解答 30",
+        "answerNo": "30",
+        "options": 5
+      },
+      {
+        "no": "21〔2〕",
+        "topic": "选择题 · 解答 31",
+        "answerNo": "31",
+        "options": 5
+      },
+      {
+        "no": "21〔3〕",
+        "topic": "选择题 · 解答 32",
+        "answerNo": "32",
+        "options": 5
+      },
+      {
+        "no": "22〔1〕",
+        "topic": "选择题 · 解答 33",
+        "answerNo": "33",
+        "options": 5
+      },
+      {
+        "no": "22〔2〕",
+        "topic": "选择题 · 解答 34",
+        "answerNo": "34",
+        "options": 5
+      },
+      {
+        "no": "22〔3〕",
+        "topic": "选择题 · 解答 35",
+        "answerNo": "35",
+        "options": 5
+      }
+    ],
+    "access": "owned",
+    "archive": "ans2021j_grade2-20210622124958-20210622124958.pdf",
+    "verifiedAt": "2026-12-19"
+  },
+  {
+    "id": "research-past-202106",
+    "stage": "research",
+    "kind": "past",
+    "title": "統計検定準1級 · 2021年6月20日（PBT）",
+    "url": "https://books.jitsumu.co.jp/book/b590880.html",
+    "sourceUrl": "https://www.toukei-kentei.jp/preparation/books/",
+    "note": "官方问题集 ISBN 9784788925571。按原卷题号收录 28 个选择题答题格和 7 个记述格，其中 3 个公式题需对书自评，另卷论述题未收录。需自备问题集，链接打开出版社书目页。 题号依据考方当年公布的答案表存档。旧网址已失效，请以原书及勘误为准。",
+    "issuer": "一般財団法人統計質保証推進協会",
+    "items": [
+      {
+        "no": "1〔1〕",
+        "topic": "数值题 · 記述 1",
+        "answerNo": "記述1",
+        "keyType": "number"
+      },
+      {
+        "no": "1〔2〕",
+        "topic": "数值题 · 記述 2",
+        "answerNo": "記述2",
+        "keyType": "number"
+      },
+      {
+        "no": "2〔1〕",
+        "topic": "公式题 · 記述 3",
+        "answerNo": "記述3"
+      },
+      {
+        "no": "2〔2〕",
+        "topic": "公式题 · 記述 4",
+        "answerNo": "記述4"
+      },
+      {
+        "no": "2〔3〕",
+        "topic": "公式题 · 記述 5",
+        "answerNo": "記述5"
+      },
+      {
+        "no": "3〔1〕",
+        "topic": "选择题 · 解答 1",
+        "answerNo": "1",
+        "options": 5
+      },
+      {
+        "no": "3〔2〕",
+        "topic": "选择题 · 解答 2",
+        "answerNo": "2",
+        "options": 5
+      },
+      {
+        "no": "4〔1-1〕",
+        "topic": "选择题 · 解答 3",
+        "answerNo": "3",
+        "options": 5
+      },
+      {
+        "no": "4〔1-2〕",
+        "topic": "选择题 · 解答 4",
+        "answerNo": "4",
+        "options": 5
+      },
+      {
+        "no": "4〔2〕",
+        "topic": "选择题 · 解答 5",
+        "answerNo": "5",
+        "options": 5
+      },
+      {
+        "no": "4〔3〕",
+        "topic": "选择题 · 解答 6",
+        "answerNo": "6",
+        "options": 5
+      },
+      {
+        "no": "5〔1〕",
+        "topic": "选择题 · 解答 7",
+        "answerNo": "7",
+        "options": 5
+      },
+      {
+        "no": "5〔2〕",
+        "topic": "选择题 · 解答 8",
+        "answerNo": "8",
+        "options": 5
+      },
+      {
+        "no": "5〔3〕",
+        "topic": "选择题 · 解答 9",
+        "answerNo": "9",
+        "options": 5
+      },
+      {
+        "no": "6〔1〕",
+        "topic": "选择题 · 解答 10",
+        "answerNo": "10",
+        "options": 5
+      },
+      {
+        "no": "6〔2〕",
+        "topic": "选择题 · 解答 11",
+        "answerNo": "11",
+        "options": 5
+      },
+      {
+        "no": "7〔1-1〕",
+        "topic": "选择题 · 解答 12",
+        "answerNo": "12",
+        "options": 5
+      },
+      {
+        "no": "7〔1-2〕",
+        "topic": "选择题 · 解答 13",
+        "answerNo": "13",
+        "options": 5
+      },
+      {
+        "no": "7〔1-3〕",
+        "topic": "选择题 · 解答 14",
+        "answerNo": "14",
+        "options": 5
+      },
+      {
+        "no": "7〔2〕",
+        "topic": "选择题 · 解答 15",
+        "answerNo": "15",
+        "options": 5
+      },
+      {
+        "no": "8〔1〕",
+        "topic": "选择题 · 解答 16",
+        "answerNo": "16",
+        "options": 5
+      },
+      {
+        "no": "8〔2〕",
+        "topic": "选择题 · 解答 17",
+        "answerNo": "17",
+        "options": 5
+      },
+      {
+        "no": "8〔3〕",
+        "topic": "选择题 · 解答 18",
+        "answerNo": "18",
+        "options": 5
+      },
+      {
+        "no": "9〔1〕",
+        "topic": "选择题 · 解答 19",
+        "answerNo": "19",
+        "options": 5
+      },
+      {
+        "no": "9〔2〕",
+        "topic": "选择题 · 解答 20",
+        "answerNo": "20",
+        "options": 5
+      },
+      {
+        "no": "9〔3〕",
+        "topic": "选择题 · 解答 21",
+        "answerNo": "21",
+        "options": 5
+      },
+      {
+        "no": "10〔1〕",
+        "topic": "选择题 · 解答 22",
+        "answerNo": "22",
+        "options": 5
+      },
+      {
+        "no": "10〔2〕",
+        "topic": "选择题 · 解答 23",
+        "answerNo": "23",
+        "options": 5
+      },
+      {
+        "no": "10〔3〕",
+        "topic": "选择题 · 解答 24",
+        "answerNo": "24",
+        "options": 5
+      },
+      {
+        "no": "10〔4〕",
+        "topic": "选择题 · 解答 25",
+        "answerNo": "25",
+        "options": 5
+      },
+      {
+        "no": "11〔1〕",
+        "topic": "选择题 · 解答 26",
+        "answerNo": "26",
+        "options": 5
+      },
+      {
+        "no": "11〔2〕",
+        "topic": "选择题 · 解答 27",
+        "answerNo": "27",
+        "options": 5
+      },
+      {
+        "no": "11〔3〕",
+        "topic": "选择题 · 解答 28",
+        "answerNo": "28",
+        "options": 5
+      },
+      {
+        "no": "12〔1〕",
+        "topic": "数值题 · 記述 6",
+        "answerNo": "記述6",
+        "keyType": "number"
+      },
+      {
+        "no": "12〔2〕",
+        "topic": "数值题 · 記述 7",
+        "answerNo": "記述7",
+        "keyType": "number"
+      }
+    ],
+    "access": "owned",
+    "archive": "ans2021j_grade1semi-20210622124958-20210622124958.pdf",
+    "verifiedAt": "2026-12-19"
+  },
+  {
+    "id": "career-sample-202606",
+    "stage": "career",
+    "kind": "sample",
+    "title": "DS検定★ 公式模擬問題（2026年6月版）",
+    "url": "https://www.datascientist.or.jp/common/docs/practice_v2.pdf",
+    "answerUrl": "https://www.datascientist.or.jp/common/docs/practice_v2.pdf",
+    "sourceUrl": "https://www.datascientist.or.jp/dscertification/what/",
+    "note": "官方模拟题共10题。第2至5题附详细讲解。各页下方倒印答案，第6、8页各有两道题。",
+    "issuer": "一般社団法人データサイエンティスト協会",
+    "items": [
+      {
+        "no": "1",
+        "page": 1,
+        "topic": "立项与业务目标",
+        "answerPage": 1,
+        "options": 4
+      },
+      {
+        "no": "2",
+        "page": 2,
+        "topic": "技术与社会变迁",
+        "answerPage": 2,
+        "options": 4
+      },
+      {
+        "no": "3",
+        "page": 3,
+        "topic": "AI 治理设计",
+        "answerPage": 3,
+        "options": 4
+      },
+      {
+        "no": "4",
+        "page": 4,
+        "topic": "数据使用约定",
+        "answerPage": 4,
+        "options": 4
+      },
+      {
+        "no": "5",
+        "page": 5,
+        "topic": "改进实施流程",
+        "answerPage": 5,
+        "options": 4
+      },
+      {
+        "no": "6",
+        "page": 6,
+        "topic": "类别变量编码",
+        "answerPage": 6,
+        "options": 4
+      },
+      {
+        "no": "7",
+        "page": 6,
+        "topic": "预测与聚合粒度",
+        "answerPage": 6,
+        "options": 4
+      },
+      {
+        "no": "8",
+        "page": 7,
+        "topic": "建模前的数据探索",
+        "answerPage": 7,
+        "options": 4
+      },
+      {
+        "no": "9",
+        "page": 8,
+        "topic": "系统可用性",
+        "answerPage": 8,
+        "options": 4
+      },
+      {
+        "no": "10",
+        "page": 8,
+        "topic": "SQL 条件筛选",
+        "answerPage": 8,
+        "options": 4
+      }
+    ],
+    "access": "free",
+    "verifiedAt": "2026-12-19"
+  },
+  {
+    "id": "ml-sample-ds-advanced",
+    "stage": "ml",
+    "kind": "sample",
+    "title": "統計検定 データサイエンス発展 サンプル問題",
+    "url": "https://www.toukei-kentei.jp/hubfs/files/grade/grade12_sample_exercises.pdf",
+    "answerUrl": "https://www.toukei-kentei.jp/hubfs/files/grade/grade12_sample_answer.pdf",
+    "sourceUrl": "https://www.toukei-kentei.jp/grade/ds_advanced/",
+    "note": "官方样题共8题。第8题分两个数值空，分别计分。第2题按原样题的时代背景核对答案。",
+    "issuer": "一般財団法人統計質保証推進協会",
+    "items": [
+      {
+        "no": "1",
+        "page": 1,
+        "topic": "数据采集与通信",
+        "answerPage": 2,
+        "options": 5
+      },
+      {
+        "no": "2",
+        "page": 1,
+        "topic": "信用评估与公平",
+        "answerPage": 2,
+        "options": 5
+      },
+      {
+        "no": "3",
+        "page": 1,
+        "topic": "汇总统计与隐私",
+        "answerPage": 2,
+        "options": 5
+      },
+      {
+        "no": "4",
+        "page": 2,
+        "topic": "均值计算流程图",
+        "answerPage": 2,
+        "options": 5
+      },
+      {
+        "no": "5",
+        "page": 3,
+        "topic": "人口统计与矩阵求和",
+        "answerPage": 3,
+        "options": 5
+      },
+      {
+        "no": "6",
+        "page": 4,
+        "topic": "平方误差最小化",
+        "answerPage": 3,
+        "options": 6
+      },
+      {
+        "no": "7",
+        "page": 5,
+        "topic": "Python 二分法",
+        "answerPage": 3,
+        "options": 5
+      },
+      {
+        "no": "8ア",
+        "page": 6,
+        "topic": "匿名化等级",
+        "keyType": "number",
+        "answerPage": 3
+      },
+      {
+        "no": "8イ",
+        "page": 6,
+        "topic": "分组数据均值",
+        "keyType": "number",
+        "answerPage": 3
+      }
+    ],
+    "access": "free",
+    "verifiedAt": "2026-12-19"
+  },
+  {
+    "id": "base-book-text",
+    "stage": "base",
+    "kind": "book",
+    "title": "統計学基礎｜改訂版",
+    "url": "https://www.tokyo-tosho.co.jp/02227/",
+    "sourceUrl": "https://www.toukei-kentei.jp/preparation/books/",
+    "note": "2 级官方教材，2015 年改订版。ISBN 9784489022272。需自备原书，考方另提供 13 页练习解答。按原书小节题号核对后自评。",
+    "issuer": "東京図書",
+    "items": [
+      {
+        "no": "1.1",
+        "answerPage": 2,
+        "topic": "第 1 章 · 练习 1"
+      },
+      {
+        "no": "1.2",
+        "answerPage": 6,
+        "topic": "第 1 章 · 练习 2"
+      },
+      {
+        "no": "1.3",
+        "answerPage": 6,
+        "topic": "第 1 章 · 练习 3"
+      },
+      {
+        "no": "2.1",
+        "answerPage": 7,
+        "topic": "第 2 章 · 练习 1"
+      },
+      {
+        "no": "2.2",
+        "answerPage": 7,
+        "topic": "第 2 章 · 练习 2"
+      },
+      {
+        "no": "2.3",
+        "answerPage": 7,
+        "topic": "第 2 章 · 练习 3"
+      },
+      {
+        "no": "2.4",
+        "answerPage": 7,
+        "topic": "第 2 章 · 练习 4"
+      },
+      {
+        "no": "2.5",
+        "answerPage": 7,
+        "topic": "第 2 章 · 练习 5"
+      },
+      {
+        "no": "2.6",
+        "answerPage": 8,
+        "topic": "第 2 章 · 练习 6"
+      },
+      {
+        "no": "3.1",
+        "answerPage": 8,
+        "topic": "第 3 章 · 练习 1"
+      },
+      {
+        "no": "3.2",
+        "answerPage": 8,
+        "topic": "第 3 章 · 练习 2"
+      },
+      {
+        "no": "3.3",
+        "answerPage": 9,
+        "topic": "第 3 章 · 练习 3"
+      },
+      {
+        "no": "3.4",
+        "answerPage": 9,
+        "topic": "第 3 章 · 练习 4"
+      },
+      {
+        "no": "3.5",
+        "answerPage": 9,
+        "topic": "第 3 章 · 练习 5"
+      },
+      {
+        "no": "4.1",
+        "answerPage": 10,
+        "topic": "第 4 章 · 练习 1"
+      },
+      {
+        "no": "4.2",
+        "answerPage": 10,
+        "topic": "第 4 章 · 练习 2"
+      },
+      {
+        "no": "4.3",
+        "answerPage": 10,
+        "topic": "第 4 章 · 练习 3"
+      },
+      {
+        "no": "4.4",
+        "answerPage": 11,
+        "topic": "第 4 章 · 练习 4"
+      },
+      {
+        "no": "4.5",
+        "answerPage": 11,
+        "topic": "第 4 章 · 练习 5"
+      },
+      {
+        "no": "4.6",
+        "answerPage": 11,
+        "topic": "第 4 章 · 练习 6"
+      },
+      {
+        "no": "5.1",
+        "answerPage": 12,
+        "topic": "第 5 章 · 练习 1"
+      },
+      {
+        "no": "5.2",
+        "answerPage": 12,
+        "topic": "第 5 章 · 练习 2"
+      },
+      {
+        "no": "5.3",
+        "answerPage": 12,
+        "topic": "第 5 章 · 练习 3"
+      },
+      {
+        "no": "5.4",
+        "answerPage": 12,
+        "topic": "第 5 章 · 练习 4"
+      },
+      {
+        "no": "6.1",
+        "answerPage": 13,
+        "topic": "第 6 章 · 练习 1"
+      },
+      {
+        "no": "6.2",
+        "answerPage": 13,
+        "topic": "第 6 章 · 练习 2"
+      }
+    ],
+    "access": "owned",
+    "answerUrl": "https://www.toukei-kentei.jp/hubfs/files/preparation/books/text/2_grtext_ans_20210402.pdf",
+    "verifiedAt": "2026-12-19"
+  },
+  {
+    "id": "career-reference-v4-solutions",
+    "stage": "career",
+    "kind": "book",
+    "title": "DS検定★ 公式リファレンスブック 第4版 · 书内模拟题",
+    "url": "https://gihyo.jp/book/2026/978-4-297-15648-0",
+    "sourceUrl": "https://gihyo.jp/book/2026/978-4-297-15648-0/support",
+    "note": "ISBN 9784297156480。需自备第 4 版原书，出版社提供书内 50 题的解答与解析。选项 a、b、c、d 分别对应 1、2、3、4。另有 100 题需购书领取。",
+    "issuer": "技術評論社",
+    "items": [
+      {
+        "no": "1",
+        "topic": "产品导入",
+        "answerPage": 2,
+        "options": 4
+      },
+      {
+        "no": "2",
+        "topic": "调查结果解读",
+        "answerPage": 2,
+        "options": 4
+      },
+      {
+        "no": "3",
+        "topic": "数据伦理",
+        "answerPage": 2,
+        "options": 4
+      },
+      {
+        "no": "4",
+        "topic": "问卷设计",
+        "answerPage": 2,
+        "options": 4
+      },
+      {
+        "no": "5",
+        "topic": "大语言模型",
+        "answerPage": 2,
+        "options": 4
+      },
+      {
+        "no": "6",
+        "topic": "分析验证",
+        "answerPage": 3,
+        "options": 4
+      },
+      {
+        "no": "7",
+        "topic": "少样本提示",
+        "answerPage": 3,
+        "options": 4
+      },
+      {
+        "no": "8",
+        "topic": "技术替代",
+        "answerPage": 3,
+        "options": 4
+      },
+      {
+        "no": "9",
+        "topic": "易用性定义",
+        "answerPage": 3,
+        "options": 4
+      },
+      {
+        "no": "10",
+        "topic": "一线需求",
+        "answerPage": 3,
+        "options": 4
+      },
+      {
+        "no": "11",
+        "topic": "数据使用权",
+        "answerPage": 4,
+        "options": 4
+      },
+      {
+        "no": "12",
+        "topic": "方法说明",
+        "answerPage": 4,
+        "options": 4
+      },
+      {
+        "no": "13",
+        "topic": "客户体验评估",
+        "answerPage": 4,
+        "options": 4
+      },
+      {
+        "no": "14",
+        "topic": "公平性",
+        "answerPage": 4,
+        "options": 4
+      },
+      {
+        "no": "15",
+        "topic": "梯度",
+        "answerPage": 4,
+        "options": 4
+      },
+      {
+        "no": "16",
+        "topic": "集合运算",
+        "answerPage": 4,
+        "options": 4
+      },
+      {
+        "no": "17",
+        "topic": "标准差",
+        "answerPage": 5,
+        "options": 4
+      },
+      {
+        "no": "18",
+        "topic": "相关性",
+        "answerPage": 5,
+        "options": 4
+      },
+      {
+        "no": "19",
+        "topic": "对数坐标",
+        "answerPage": 5,
+        "options": 4
+      },
+      {
+        "no": "20",
+        "topic": "假设检验",
+        "answerPage": 5,
+        "options": 4
+      },
+      {
+        "no": "21",
+        "topic": "坐标轴",
+        "answerPage": 5,
+        "options": 4
+      },
+      {
+        "no": "22",
+        "topic": "箱线图",
+        "answerPage": 6,
+        "options": 4
+      },
+      {
+        "no": "23",
+        "topic": "准确率",
+        "answerPage": 6,
+        "options": 4
+      },
+      {
+        "no": "24",
+        "topic": "过拟合",
+        "answerPage": 6,
+        "options": 4
+      },
+      {
+        "no": "25",
+        "topic": "交叉验证",
+        "answerPage": 6,
+        "options": 4
+      },
+      {
+        "no": "26",
+        "topic": "联邦学习",
+        "answerPage": 6,
+        "options": 4
+      },
+      {
+        "no": "27",
+        "topic": "深度学习",
+        "answerPage": 7,
+        "options": 4
+      },
+      {
+        "no": "28",
+        "topic": "时间序列",
+        "answerPage": 7,
+        "options": 4
+      },
+      {
+        "no": "29",
+        "topic": "树状图",
+        "answerPage": 7,
+        "options": 4
+      },
+      {
+        "no": "30",
+        "topic": "图结构",
+        "answerPage": 7,
+        "options": 4
+      },
+      {
+        "no": "31",
+        "topic": "内容推荐",
+        "answerPage": 7,
+        "options": 4
+      },
+      {
+        "no": "32",
+        "topic": "卷积填充",
+        "answerPage": 8,
+        "options": 4
+      },
+      {
+        "no": "33",
+        "topic": "托管服务",
+        "answerPage": 8,
+        "options": 4
+      },
+      {
+        "no": "34",
+        "topic": "实体关系图",
+        "answerPage": 8,
+        "options": 4
+      },
+      {
+        "no": "35",
+        "topic": "第一范式",
+        "answerPage": 8,
+        "options": 4
+      },
+      {
+        "no": "36",
+        "topic": "分布式处理",
+        "answerPage": 9,
+        "options": 4
+      },
+      {
+        "no": "37",
+        "topic": "表格公式",
+        "answerPage": 9,
+        "options": 4
+      },
+      {
+        "no": "38",
+        "topic": "正则表达式",
+        "answerPage": 9,
+        "options": 4
+      },
+      {
+        "no": "39",
+        "topic": "库存数据校验",
+        "answerPage": 10,
+        "options": 4
+      },
+      {
+        "no": "40",
+        "topic": "商业智能",
+        "answerPage": 10,
+        "options": 4
+      },
+      {
+        "no": "41",
+        "topic": "测试方法",
+        "answerPage": 10,
+        "options": 4
+      },
+      {
+        "no": "42",
+        "topic": "图像识别",
+        "answerPage": 10,
+        "options": 4
+      },
+      {
+        "no": "43",
+        "topic": "SQL 汇总",
+        "answerPage": 11,
+        "options": 4
+      },
+      {
+        "no": "44",
+        "topic": "公钥加密基础",
+        "answerPage": 11,
+        "options": 4
+      },
+      {
+        "no": "45",
+        "topic": "OAuth",
+        "answerPage": 11,
+        "options": 4
+      },
+      {
+        "no": "46",
+        "topic": "云计算",
+        "answerPage": 11,
+        "options": 4
+      },
+      {
+        "no": "47",
+        "topic": "分析类型",
+        "answerPage": 12,
+        "options": 4
+      },
+      {
+        "no": "48",
+        "topic": "直方图",
+        "answerPage": 12,
+        "options": 4
+      },
+      {
+        "no": "49",
+        "topic": "假设设定",
+        "answerPage": 13,
+        "options": 4
+      },
+      {
+        "no": "50",
+        "topic": "分层抽样",
+        "answerPage": 13,
+        "options": 4
+      }
+    ],
+    "answerUrl": "https://gihyo.jp/assets/files/book/2026/978-4-297-15648-0/download/DS%E6%A4%9C%E5%AE%9A%E7%AC%AC4%E7%89%88_%E6%9B%B8%E7%B1%8D%E5%8F%8E%E9%8C%B2%E6%A8%A1%E6%93%AC%E8%A9%A6%E9%A8%93_%E8%A7%A3%E8%AA%AC.pdf",
+    "access": "owned",
+    "verifiedAt": "2026-12-19"
+  },
+  {
+    "id": "base-bellcurve",
+    "stage": "base",
+    "kind": "online",
+    "title": "BellCurve 統計WEB · 分章练习",
+    "url": "https://bellcurve.jp/statistics/course/",
+    "sourceUrl": "https://bellcurve.jp/statistics/book-guide/",
+    "issuer": "BellCurve（SSRI Co., Ltd.）",
+    "note": "线上教材自学，非官方试题。一章按一组自评，请在网页核对解答。纸质书的练习题与网页版不同。",
+    "items": [
+      {
+        "no": "1",
+        "topic": "统计入门与变量尺度",
+        "url": "https://bellcurve.jp/statistics/course/1719.html"
+      },
+      {
+        "no": "2",
+        "topic": "频数分布与直方图",
+        "url": "https://bellcurve.jp/statistics/course/387.html"
+      },
+      {
+        "no": "3",
+        "topic": "均值、中位数与众数",
+        "url": "https://bellcurve.jp/statistics/course/146.html"
+      },
+      {
+        "no": "4",
+        "topic": "箱线图与茎叶图",
+        "url": "https://bellcurve.jp/statistics/course/5592.html"
+      },
+      {
+        "no": "5",
+        "topic": "数据汇总与图表",
+        "url": "https://bellcurve.jp/statistics/course/5840.html"
+      },
+      {
+        "no": "6",
+        "topic": "方差、标准差与变异系数",
+        "url": "https://bellcurve.jp/statistics/course/7825.html"
+      },
+      {
+        "no": "7",
+        "topic": "排列组合与计数",
+        "url": "https://bellcurve.jp/statistics/course/5916.html"
+      },
+      {
+        "no": "8",
+        "topic": "随机事件与集合运算",
+        "url": "https://bellcurve.jp/statistics/course/7867.html"
+      },
+      {
+        "no": "9",
+        "topic": "概率与期望",
+        "url": "https://bellcurve.jp/statistics/course/7870.html"
+      },
+      {
+        "no": "10",
+        "topic": "条件概率与贝叶斯定理",
+        "url": "https://bellcurve.jp/statistics/course/7873.html"
+      },
+      {
+        "no": "11",
+        "topic": "随机变量与概率分布",
+        "url": "https://bellcurve.jp/statistics/course/7876.html"
+      },
+      {
+        "no": "12",
+        "topic": "累积分布函数、期望与方差",
+        "url": "https://bellcurve.jp/statistics/course/7879.html"
+      },
+      {
+        "no": "13",
+        "topic": "二项、泊松与几何分布",
+        "url": "https://bellcurve.jp/statistics/course/7882.html"
+      },
+      {
+        "no": "14",
+        "topic": "正态分布与标准化",
+        "url": "https://bellcurve.jp/statistics/course/7885.html"
+      },
+      {
+        "no": "15",
+        "topic": "指数分布、均匀分布与联合分布",
+        "url": "https://bellcurve.jp/statistics/course/8282.html"
+      },
+      {
+        "no": "16",
+        "topic": "样本与抽样方法",
+        "url": "https://bellcurve.jp/statistics/course/10886.html"
+      },
+      {
+        "no": "17",
+        "topic": "大数定律与中心极限定理",
+        "url": "https://bellcurve.jp/statistics/course/11049.html"
+      },
+      {
+        "no": "18",
+        "topic": "总体均值的点估计",
+        "url": "https://bellcurve.jp/statistics/course/11065.html"
+      },
+      {
+        "no": "19",
+        "topic": "均值区间估计（总体方差已知）",
+        "url": "https://bellcurve.jp/statistics/course/9664.html"
+      },
+      {
+        "no": "20",
+        "topic": "均值区间估计（总体方差未知）",
+        "url": "https://bellcurve.jp/statistics/course/9671.html"
+      },
+      {
+        "no": "21",
+        "topic": "总体比例的区间估计与样本量",
+        "url": "https://bellcurve.jp/statistics/course/9687.html"
+      },
+      {
+        "no": "22",
+        "topic": "总体方差的区间估计",
+        "url": "https://bellcurve.jp/statistics/course/9779.html"
+      },
+      {
+        "no": "23",
+        "topic": "假设检验基础与检验功效",
+        "url": "https://bellcurve.jp/statistics/course/9948.html"
+      },
+      {
+        "no": "24",
+        "topic": "单样本与双样本 t 检验",
+        "url": "https://bellcurve.jp/statistics/course/10004.html"
+      },
+      {
+        "no": "25",
+        "topic": "比例、拟合优度与独立性检验",
+        "url": "https://bellcurve.jp/statistics/course/10114.html"
+      },
+      {
+        "no": "26",
+        "topic": "相关分析与偏相关",
+        "url": "https://bellcurve.jp/statistics/course/10918.html"
+      },
+      {
+        "no": "27",
+        "topic": "线性回归与最小二乘法",
+        "url": "https://bellcurve.jp/statistics/course/10116.html"
+      },
+      {
+        "no": "28",
+        "topic": "方差齐性检验与 Welch t 检验",
+        "url": "https://bellcurve.jp/statistics/course/10118.html"
+      },
+      {
+        "no": "29",
+        "topic": "单因素方差分析",
+        "url": "https://bellcurve.jp/statistics/course/10120.html"
+      },
+      {
+        "no": "30",
+        "topic": "双因素方差分析与交互作用",
+        "url": "https://bellcurve.jp/statistics/course/10679.html"
+      }
+    ],
+    "access": "free",
+    "verifiedAt": "2026-12-19"
+  },
+  {
+    "id": "base-past-201911",
+    "stage": "base",
+    "kind": "past",
+    "title": "統計検定2級 · 2019年11月24日（PBT）",
+    "url": "https://books.jitsumu.co.jp/book/b590884.html",
+    "sourceUrl": "https://www.toukei-kentei.jp/preparation/books/",
+    "note": "官方问题集［2018～2021年］，ISBN 9784788925557。按原卷 18 个大题、35 个选择题答题格排列。需自备问题集，链接打开出版社书目页。 题号依据考方当年公布的答案表存档。旧网址已失效，请以原书及勘误为准。",
+    "issuer": "一般財団法人統計質保証推進協会",
+    "items": [
+      {
+        "no": "1〔1〕",
+        "topic": "选择题 · 解答 1",
+        "answerNo": "1",
+        "options": 5
+      },
+      {
+        "no": "1〔2〕",
+        "topic": "选择题 · 解答 2",
+        "answerNo": "2",
+        "options": 5
+      },
+      {
+        "no": "2〔1〕",
+        "topic": "选择题 · 解答 3",
+        "answerNo": "3",
+        "options": 5
+      },
+      {
+        "no": "2〔2〕",
+        "topic": "选择题 · 解答 4",
+        "answerNo": "4",
+        "options": 5
+      },
+      {
+        "no": "2〔3〕",
+        "topic": "选择题 · 解答 5",
+        "answerNo": "5",
+        "options": 5
+      },
+      {
+        "no": "3〔1〕",
+        "topic": "选择题 · 解答 6",
+        "answerNo": "6",
+        "options": 5
+      },
+      {
+        "no": "3〔2〕",
+        "topic": "选择题 · 解答 7",
+        "answerNo": "7",
+        "options": 5
+      },
+      {
+        "no": "4",
+        "topic": "选择题 · 解答 8",
+        "answerNo": "8",
+        "options": 5
+      },
+      {
+        "no": "5",
+        "topic": "选择题 · 解答 9",
+        "answerNo": "9",
+        "options": 5
+      },
+      {
+        "no": "6",
+        "topic": "选择题 · 解答 10",
+        "answerNo": "10",
+        "options": 5
+      },
+      {
+        "no": "7",
+        "topic": "选择题 · 解答 11",
+        "answerNo": "11",
+        "options": 5
+      },
+      {
+        "no": "8〔1〕",
+        "topic": "选择题 · 解答 12",
+        "answerNo": "12",
+        "options": 5
+      },
+      {
+        "no": "8〔2〕",
+        "topic": "选择题 · 解答 13",
+        "answerNo": "13",
+        "options": 5
+      },
+      {
+        "no": "9〔1〕",
+        "topic": "选择题 · 解答 14",
+        "answerNo": "14",
+        "options": 5
+      },
+      {
+        "no": "9〔2〕",
+        "topic": "选择题 · 解答 15",
+        "answerNo": "15",
+        "options": 5
+      },
+      {
+        "no": "9〔3〕",
+        "topic": "选择题 · 解答 16",
+        "answerNo": "16",
+        "options": 5
+      },
+      {
+        "no": "10〔1〕",
+        "topic": "选择题 · 解答 17",
+        "answerNo": "17",
+        "options": 5
+      },
+      {
+        "no": "10〔2〕",
+        "topic": "选择题 · 解答 18",
+        "answerNo": "18",
+        "options": 5
+      },
+      {
+        "no": "10〔3〕",
+        "topic": "选择题 · 解答 19",
+        "answerNo": "19",
+        "options": 5
+      },
+      {
+        "no": "11",
+        "topic": "选择题 · 解答 20",
+        "answerNo": "20",
+        "options": 5
+      },
+      {
+        "no": "12",
+        "topic": "选择题 · 解答 21",
+        "answerNo": "21",
+        "options": 5
+      },
+      {
+        "no": "13",
+        "topic": "选择题 · 解答 22",
+        "answerNo": "22",
+        "options": 5
+      },
+      {
+        "no": "14〔1〕",
+        "topic": "选择题 · 解答 23",
+        "answerNo": "23",
+        "options": 5
+      },
+      {
+        "no": "14〔2〕",
+        "topic": "选择题 · 解答 24",
+        "answerNo": "24",
+        "options": 5
+      },
+      {
+        "no": "15〔1〕",
+        "topic": "选择题 · 解答 25",
+        "answerNo": "25",
+        "options": 5
+      },
+      {
+        "no": "15〔2〕",
+        "topic": "选择题 · 解答 26",
+        "answerNo": "26",
+        "options": 5
+      },
+      {
+        "no": "16〔1〕",
+        "topic": "选择题 · 解答 27",
+        "answerNo": "27",
+        "options": 5
+      },
+      {
+        "no": "16〔2〕",
+        "topic": "选择题 · 解答 28",
+        "answerNo": "28",
+        "options": 5
+      },
+      {
+        "no": "16〔3〕",
+        "topic": "选择题 · 解答 29",
+        "answerNo": "29",
+        "options": 5
+      },
+      {
+        "no": "17〔1〕",
+        "topic": "选择题 · 解答 30",
+        "answerNo": "30",
+        "options": 5
+      },
+      {
+        "no": "17〔2〕",
+        "topic": "选择题 · 解答 31",
+        "answerNo": "31",
+        "options": 5
+      },
+      {
+        "no": "17〔3〕",
+        "topic": "选择题 · 解答 32",
+        "answerNo": "32",
+        "options": 5
+      },
+      {
+        "no": "18〔1〕",
+        "topic": "选择题 · 解答 33",
+        "answerNo": "33",
+        "options": 5
+      },
+      {
+        "no": "18〔2〕",
+        "topic": "选择题 · 解答 34",
+        "answerNo": "34",
+        "options": 5
+      },
+      {
+        "no": "18〔3〕",
+        "topic": "选择题 · 解答 35",
+        "answerNo": "35",
+        "options": 5
+      }
+    ],
+    "access": "owned",
+    "archive": "g2_201911_ans.pdf",
+    "verifiedAt": "2026-12-19"
+  },
+  {
+    "id": "base-past-201906",
+    "stage": "base",
+    "kind": "past",
+    "title": "統計検定2級 · 2019年6月16日（PBT）",
+    "url": "https://books.jitsumu.co.jp/book/b590884.html",
+    "sourceUrl": "https://www.toukei-kentei.jp/preparation/books/",
+    "note": "官方问题集［2018～2021年］，ISBN 9784788925557。按原卷 18 个大题、35 个选择题答题格排列。需自备问题集，链接打开出版社书目页。 题号依据考方当年公布的答案表存档。旧网址已失效，请以原书及勘误为准。",
+    "issuer": "一般財団法人統計質保証推進協会",
+    "items": [
+      {
+        "no": "1〔1〕",
+        "topic": "选择题 · 解答 1",
+        "answerNo": "1",
+        "options": 5
+      },
+      {
+        "no": "1〔2〕",
+        "topic": "选择题 · 解答 2",
+        "answerNo": "2",
+        "options": 5
+      },
+      {
+        "no": "1〔3〕",
+        "topic": "选择题 · 解答 3",
+        "answerNo": "3",
+        "options": 5
+      },
+      {
+        "no": "2〔1〕",
+        "topic": "选择题 · 解答 4",
+        "answerNo": "4",
+        "options": 5
+      },
+      {
+        "no": "2〔2〕",
+        "topic": "选择题 · 解答 5",
+        "answerNo": "5",
+        "options": 5
+      },
+      {
+        "no": "2〔3〕",
+        "topic": "选择题 · 解答 6",
+        "answerNo": "6",
+        "options": 5
+      },
+      {
+        "no": "3〔1〕",
+        "topic": "选择题 · 解答 7",
+        "answerNo": "7",
+        "options": 5
+      },
+      {
+        "no": "3〔2〕",
+        "topic": "选择题 · 解答 8",
+        "answerNo": "8",
+        "options": 5
+      },
+      {
+        "no": "4〔1〕",
+        "topic": "选择题 · 解答 9",
+        "answerNo": "9",
+        "options": 5
+      },
+      {
+        "no": "4〔2〕",
+        "topic": "选择题 · 解答 10",
+        "answerNo": "10",
+        "options": 5
+      },
+      {
+        "no": "5",
+        "topic": "选择题 · 解答 11",
+        "answerNo": "11",
+        "options": 5
+      },
+      {
+        "no": "6",
+        "topic": "选择题 · 解答 12",
+        "answerNo": "12",
+        "options": 5
+      },
+      {
+        "no": "7",
+        "topic": "选择题 · 解答 13",
+        "answerNo": "13",
+        "options": 5
+      },
+      {
+        "no": "8〔1〕",
+        "topic": "选择题 · 解答 14",
+        "answerNo": "14",
+        "options": 5
+      },
+      {
+        "no": "8〔2〕",
+        "topic": "选择题 · 解答 15",
+        "answerNo": "15",
+        "options": 5
+      },
+      {
+        "no": "9〔1〕",
+        "topic": "选择题 · 解答 16",
+        "answerNo": "16",
+        "options": 5
+      },
+      {
+        "no": "9〔2〕",
+        "topic": "选择题 · 解答 17",
+        "answerNo": "17",
+        "options": 5
+      },
+      {
+        "no": "10〔1〕",
+        "topic": "选择题 · 解答 18",
+        "answerNo": "18",
+        "options": 5
+      },
+      {
+        "no": "10〔2〕",
+        "topic": "选择题 · 解答 19",
+        "answerNo": "19",
+        "options": 5
+      },
+      {
+        "no": "11",
+        "topic": "选择题 · 解答 20",
+        "answerNo": "20",
+        "options": 5
+      },
+      {
+        "no": "12",
+        "topic": "选择题 · 解答 21",
+        "answerNo": "21",
+        "options": 5
+      },
+      {
+        "no": "13〔1〕",
+        "topic": "选择题 · 解答 22",
+        "answerNo": "22",
+        "options": 5
+      },
+      {
+        "no": "13〔2〕",
+        "topic": "选择题 · 解答 23",
+        "answerNo": "23",
+        "options": 5
+      },
+      {
+        "no": "13〔3〕",
+        "topic": "选择题 · 解答 24",
+        "answerNo": "24",
+        "options": 5
+      },
+      {
+        "no": "14",
+        "topic": "选择题 · 解答 25",
+        "answerNo": "25",
+        "options": 5
+      },
+      {
+        "no": "15〔1〕",
+        "topic": "选择题 · 解答 26",
+        "answerNo": "26",
+        "options": 5
+      },
+      {
+        "no": "15〔2〕",
+        "topic": "选择题 · 解答 27",
+        "answerNo": "27",
+        "options": 5
+      },
+      {
+        "no": "16〔1〕",
+        "topic": "选择题 · 解答 28",
+        "answerNo": "28",
+        "options": 5
+      },
+      {
+        "no": "16〔2〕",
+        "topic": "选择题 · 解答 29",
+        "answerNo": "29",
+        "options": 5
+      },
+      {
+        "no": "16〔3〕",
+        "topic": "选择题 · 解答 30",
+        "answerNo": "30",
+        "options": 5
+      },
+      {
+        "no": "17〔1〕",
+        "topic": "选择题 · 解答 31",
+        "answerNo": "31",
+        "options": 5
+      },
+      {
+        "no": "17〔2〕",
+        "topic": "选择题 · 解答 32",
+        "answerNo": "32",
+        "options": 5
+      },
+      {
+        "no": "17〔3〕",
+        "topic": "选择题 · 解答 33",
+        "answerNo": "33",
+        "options": 5
+      },
+      {
+        "no": "18〔1〕",
+        "topic": "选择题 · 解答 34",
+        "answerNo": "34",
+        "options": 5
+      },
+      {
+        "no": "18〔2〕",
+        "topic": "选择题 · 解答 35",
+        "answerNo": "35",
+        "options": 5
+      }
+    ],
+    "access": "owned",
+    "archive": "g2_201906_ans.pdf",
+    "verifiedAt": "2026-12-19"
+  },
+  {
+    "id": "base-past-201806",
+    "stage": "base",
+    "kind": "past",
+    "title": "統計検定2級 · 2018年6月17日（PBT）",
+    "url": "https://books.jitsumu.co.jp/book/b590884.html",
+    "sourceUrl": "https://www.toukei-kentei.jp/preparation/books/",
+    "note": "官方问题集［2018～2021年］，ISBN 9784788925557。按原卷 16 个大题、34 个选择题答题格排列。需自备问题集，链接打开出版社书目页。 题号依据考方当年公布的答案表存档。旧网址已失效，请以原书及勘误为准。",
+    "issuer": "一般財団法人統計質保証推進協会",
+    "items": [
+      {
+        "no": "1〔1〕",
+        "topic": "选择题 · 解答 1",
+        "answerNo": "1",
+        "options": 5
+      },
+      {
+        "no": "1〔2〕",
+        "topic": "选择题 · 解答 2",
+        "answerNo": "2",
+        "options": 5
+      },
+      {
+        "no": "2〔1〕",
+        "topic": "选择题 · 解答 3",
+        "answerNo": "3",
+        "options": 5
+      },
+      {
+        "no": "2〔2〕",
+        "topic": "选择题 · 解答 4",
+        "answerNo": "4",
+        "options": 5
+      },
+      {
+        "no": "2〔3〕",
+        "topic": "选择题 · 解答 5",
+        "answerNo": "5",
+        "options": 5
+      },
+      {
+        "no": "3〔1〕",
+        "topic": "选择题 · 解答 6",
+        "answerNo": "6",
+        "options": 5
+      },
+      {
+        "no": "3〔2〕",
+        "topic": "选择题 · 解答 7",
+        "answerNo": "7",
+        "options": 5
+      },
+      {
+        "no": "3〔3〕",
+        "topic": "选择题 · 解答 8",
+        "answerNo": "8",
+        "options": 5
+      },
+      {
+        "no": "4〔1〕",
+        "topic": "选择题 · 解答 9",
+        "answerNo": "9",
+        "options": 5
+      },
+      {
+        "no": "4〔2〕",
+        "topic": "选择题 · 解答 10",
+        "answerNo": "10",
+        "options": 5
+      },
+      {
+        "no": "5",
+        "topic": "选择题 · 解答 11",
+        "answerNo": "11",
+        "options": 5
+      },
+      {
+        "no": "6",
+        "topic": "选择题 · 解答 12",
+        "answerNo": "12",
+        "options": 5
+      },
+      {
+        "no": "7〔1〕",
+        "topic": "选择题 · 解答 13",
+        "answerNo": "13",
+        "options": 5
+      },
+      {
+        "no": "7〔2〕",
+        "topic": "选择题 · 解答 14",
+        "answerNo": "14",
+        "options": 5
+      },
+      {
+        "no": "8〔1〕",
+        "topic": "选择题 · 解答 15",
+        "answerNo": "15",
+        "options": 5
+      },
+      {
+        "no": "8〔2〕",
+        "topic": "选择题 · 解答 16",
+        "answerNo": "16",
+        "options": 5
+      },
+      {
+        "no": "8〔3〕",
+        "topic": "选择题 · 解答 17",
+        "answerNo": "17",
+        "options": 5
+      },
+      {
+        "no": "9〔1〕",
+        "topic": "选择题 · 解答 18",
+        "answerNo": "18",
+        "options": 5
+      },
+      {
+        "no": "9〔2〕",
+        "topic": "选择题 · 解答 19",
+        "answerNo": "19",
+        "options": 5
+      },
+      {
+        "no": "10〔1〕",
+        "topic": "选择题 · 解答 20",
+        "answerNo": "20",
+        "options": 5
+      },
+      {
+        "no": "10〔2〕",
+        "topic": "选择题 · 解答 21",
+        "answerNo": "21",
+        "options": 5
+      },
+      {
+        "no": "11〔1〕",
+        "topic": "选择题 · 解答 22",
+        "answerNo": "22",
+        "options": 5
+      },
+      {
+        "no": "11〔2〕",
+        "topic": "选择题 · 解答 23",
+        "answerNo": "23",
+        "options": 5
+      },
+      {
+        "no": "12〔1〕",
+        "topic": "选择题 · 解答 24",
+        "answerNo": "24",
+        "options": 5
+      },
+      {
+        "no": "12〔2〕",
+        "topic": "选择题 · 解答 25",
+        "answerNo": "25",
+        "options": 5
+      },
+      {
+        "no": "13〔1〕",
+        "topic": "选择题 · 解答 26",
+        "answerNo": "26",
+        "options": 5
+      },
+      {
+        "no": "13〔2〕",
+        "topic": "选择题 · 解答 27",
+        "answerNo": "27",
+        "options": 5
+      },
+      {
+        "no": "14〔1〕",
+        "topic": "选择题 · 解答 28",
+        "answerNo": "28",
+        "options": 5
+      },
+      {
+        "no": "14〔2〕",
+        "topic": "选择题 · 解答 29",
+        "answerNo": "29",
+        "options": 5
+      },
+      {
+        "no": "14〔3〕",
+        "topic": "选择题 · 解答 30",
+        "answerNo": "30",
+        "options": 5
+      },
+      {
+        "no": "15〔1〕",
+        "topic": "选择题 · 解答 31",
+        "answerNo": "31",
+        "options": 5
+      },
+      {
+        "no": "15〔2〕",
+        "topic": "选择题 · 解答 32",
+        "answerNo": "32",
+        "options": 5
+      },
+      {
+        "no": "15〔3〕",
+        "topic": "选择题 · 解答 33",
+        "answerNo": "33",
+        "options": 5
+      },
+      {
+        "no": "16",
+        "topic": "选择题 · 解答 34",
+        "answerNo": "34",
+        "options": 5
+      }
+    ],
+    "access": "owned",
+    "archive": "ans2018j_grade2.pdf",
+    "verifiedAt": "2026-12-19"
+  },
+  {
+    "id": "research-past-201906",
+    "stage": "research",
+    "kind": "past",
+    "title": "統計検定準1級 · 2019年6月16日（PBT）",
+    "url": "https://books.jitsumu.co.jp/book/b590880.html",
+    "sourceUrl": "https://www.toukei-kentei.jp/preparation/books/",
+    "note": "官方问题集 ISBN 9784788925571。按原卷题号收录 24 个选择题答题格和 10 个部分记述格。记述第 4、6、8–10 格需对书自评。另卷论述题未收录。需自备问题集，链接打开出版社书目页。 题号依据考方当年公布的答案表存档。旧网址已失效，请以原书及勘误为准。",
+    "issuer": "一般財団法人統計質保証推進協会",
+    "items": [
+      {
+        "no": "1〔1-1〕",
+        "topic": "数值题 · 記述 1",
+        "answerNo": "記述1",
+        "keyType": "number"
+      },
+      {
+        "no": "1〔1-2〕",
+        "topic": "数值题 · 記述 2",
+        "answerNo": "記述2",
+        "keyType": "number"
+      },
+      {
+        "no": "1〔2-1〕",
+        "topic": "数值题 · 記述 3",
+        "answerNo": "記述3",
+        "keyType": "number"
+      },
+      {
+        "no": "1〔2-2〕",
+        "topic": "术语题 · 記述 4",
+        "answerNo": "記述4"
+      },
+      {
+        "no": "2〔1〕",
+        "topic": "数值题 · 記述 5",
+        "answerNo": "記述5",
+        "keyType": "number"
+      },
+      {
+        "no": "2〔2〕",
+        "topic": "分数题 · 記述 6",
+        "answerNo": "記述6"
+      },
+      {
+        "no": "3〔1-1〕",
+        "topic": "选择题 · 解答 1",
+        "answerNo": "1",
+        "options": 5
+      },
+      {
+        "no": "3〔1-2〕",
+        "topic": "选择题 · 解答 2",
+        "answerNo": "2",
+        "options": 5
+      },
+      {
+        "no": "3〔2-1〕",
+        "topic": "选择题 · 解答 3",
+        "answerNo": "3",
+        "options": 5
+      },
+      {
+        "no": "3〔2-2〕",
+        "topic": "选择题 · 解答 4",
+        "answerNo": "4",
+        "options": 5
+      },
+      {
+        "no": "4〔1〕",
+        "topic": "选择题 · 解答 5",
+        "answerNo": "5",
+        "options": 5
+      },
+      {
+        "no": "4〔2〕",
+        "topic": "选择题 · 解答 6",
+        "answerNo": "6",
+        "options": 5
+      },
+      {
+        "no": "4〔3〕",
+        "topic": "选择题 · 解答 7",
+        "answerNo": "7",
+        "options": 5
+      },
+      {
+        "no": "5",
+        "topic": "选择题 · 解答 8",
+        "answerNo": "8",
+        "options": 5
+      },
+      {
+        "no": "6〔1〕",
+        "topic": "选择题 · 解答 9",
+        "answerNo": "9",
+        "options": 5
+      },
+      {
+        "no": "6〔2〕",
+        "topic": "选择题 · 解答 10",
+        "answerNo": "10",
+        "options": 5
+      },
+      {
+        "no": "6〔3〕",
+        "topic": "选择题 · 解答 11",
+        "answerNo": "11",
+        "options": 5
+      },
+      {
+        "no": "6〔4〕",
+        "topic": "选择题 · 解答 12",
+        "answerNo": "12",
+        "options": 5
+      },
+      {
+        "no": "7〔1〕",
+        "topic": "选择题 · 解答 13",
+        "answerNo": "13",
+        "options": 5
+      },
+      {
+        "no": "7〔2〕",
+        "topic": "选择题 · 解答 14",
+        "answerNo": "14",
+        "options": 5
+      },
+      {
+        "no": "7〔3〕",
+        "topic": "选择题 · 解答 15",
+        "answerNo": "15",
+        "options": 5
+      },
+      {
+        "no": "8〔1〕",
+        "topic": "选择题 · 解答 16",
+        "answerNo": "16",
+        "options": 5
+      },
+      {
+        "no": "8〔2〕",
+        "topic": "选择题 · 解答 17",
+        "answerNo": "17",
+        "options": 5
+      },
+      {
+        "no": "9〔1〕",
+        "topic": "选择题 · 解答 18",
+        "answerNo": "18",
+        "options": 5
+      },
+      {
+        "no": "9〔2〕",
+        "topic": "选择题 · 解答 19",
+        "answerNo": "19",
+        "options": 5
+      },
+      {
+        "no": "9〔3〕",
+        "topic": "选择题 · 解答 20",
+        "answerNo": "20",
+        "options": 5
+      },
+      {
+        "no": "10〔1〕",
+        "topic": "选择题 · 解答 21",
+        "answerNo": "21",
+        "options": 5
+      },
+      {
+        "no": "10〔2〕",
+        "topic": "选择题 · 解答 22",
+        "answerNo": "22",
+        "options": 5
+      },
+      {
+        "no": "10〔3〕",
+        "topic": "选择题 · 解答 23",
+        "answerNo": "23",
+        "options": 5
+      },
+      {
+        "no": "10〔4〕",
+        "topic": "选择题 · 解答 24",
+        "answerNo": "24",
+        "options": 5
+      },
+      {
+        "no": "11〔1〕",
+        "topic": "数值题 · 記述 7",
+        "answerNo": "記述7",
+        "keyType": "number"
+      },
+      {
+        "no": "11〔2〕",
+        "topic": "公式题 · 記述 8",
+        "answerNo": "記述8"
+      },
+      {
+        "no": "12〔1〕",
+        "topic": "不等式题 · 記述 9",
+        "answerNo": "記述9"
+      },
+      {
+        "no": "12〔2〕",
+        "topic": "说明题 · 記述 10",
+        "answerNo": "記述10"
+      }
+    ],
+    "access": "owned",
+    "archive": "ans2019j_grade1semi.pdf",
+    "verifiedAt": "2026-12-19"
+  },
+  {
+    "id": "research-past-201806",
+    "stage": "research",
+    "kind": "past",
+    "title": "統計検定準1級 · 2018年6月17日（PBT）",
+    "url": "https://books.jitsumu.co.jp/book/b590880.html",
+    "sourceUrl": "https://www.toukei-kentei.jp/preparation/books/",
+    "note": "官方问题集 ISBN 9784788925571。按原卷题号收录 24 个选择题答题格和 10 个部分记述格。记述第 1、2 格仅填百分号前的数字，第 3 格用小数作答，第 4–10 格需对书自评。另卷论述题未收录。需自备问题集，链接打开出版社书目页。 题号依据考方当年公布的答案表存档。旧网址已失效，请以原书及勘误为准。",
+    "issuer": "一般財団法人統計質保証推進協会",
+    "items": [
+      {
+        "no": "1〔1〕",
+        "topic": "百分数题（仅填 % 前的数字） · 記述 1",
+        "answerNo": "記述1",
+        "keyType": "number"
+      },
+      {
+        "no": "1〔2〕",
+        "topic": "百分数题（仅填 % 前的数字） · 記述 2",
+        "answerNo": "記述2",
+        "keyType": "number"
+      },
+      {
+        "no": "2〔1〕",
+        "topic": "分数题（用小数作答） · 記述 3",
+        "answerNo": "記述3",
+        "keyType": "number"
+      },
+      {
+        "no": "2〔2〕",
+        "topic": "分数题 · 記述 4",
+        "answerNo": "記述4"
+      },
+      {
+        "no": "2〔3〕",
+        "topic": "分数题 · 記述 5",
+        "answerNo": "記述5"
+      },
+      {
+        "no": "3〔1〕",
+        "topic": "说明题 · 記述 6",
+        "answerNo": "記述6"
+      },
+      {
+        "no": "3〔2〕",
+        "topic": "说明题 · 記述 7",
+        "answerNo": "記述7"
+      },
+      {
+        "no": "4〔1〕",
+        "topic": "选择题 · 解答 1",
+        "answerNo": "1",
+        "options": 5
+      },
+      {
+        "no": "4〔2〕",
+        "topic": "选择题 · 解答 2",
+        "answerNo": "2",
+        "options": 5
+      },
+      {
+        "no": "5〔1〕",
+        "topic": "选择题 · 解答 3",
+        "answerNo": "3",
+        "options": 5
+      },
+      {
+        "no": "5〔2〕",
+        "topic": "选择题 · 解答 4",
+        "answerNo": "4",
+        "options": 5
+      },
+      {
+        "no": "5〔3〕",
+        "topic": "选择题 · 解答 5",
+        "answerNo": "5",
+        "options": 5
+      },
+      {
+        "no": "6〔1〕",
+        "topic": "选择题 · 解答 6",
+        "answerNo": "6",
+        "options": 5
+      },
+      {
+        "no": "6〔2〕",
+        "topic": "选择题 · 解答 7",
+        "answerNo": "7",
+        "options": 5
+      },
+      {
+        "no": "6〔3〕",
+        "topic": "选择题 · 解答 8",
+        "answerNo": "8",
+        "options": 5
+      },
+      {
+        "no": "7〔1〕",
+        "topic": "选择题 · 解答 9",
+        "answerNo": "9",
+        "options": 5
+      },
+      {
+        "no": "7〔2〕",
+        "topic": "选择题 · 解答 10",
+        "answerNo": "10",
+        "options": 5
+      },
+      {
+        "no": "7〔3〕",
+        "topic": "选择题 · 解答 11",
+        "answerNo": "11",
+        "options": 5
+      },
+      {
+        "no": "8〔1〕",
+        "topic": "选择题 · 解答 12",
+        "answerNo": "12",
+        "options": 5
+      },
+      {
+        "no": "8〔2〕",
+        "topic": "选择题 · 解答 13",
+        "answerNo": "13",
+        "options": 5
+      },
+      {
+        "no": "8〔3〕",
+        "topic": "选择题 · 解答 14",
+        "answerNo": "14",
+        "options": 5
+      },
+      {
+        "no": "9〔1〕",
+        "topic": "选择题 · 解答 15",
+        "answerNo": "15",
+        "options": 5
+      },
+      {
+        "no": "9〔2〕",
+        "topic": "选择题 · 解答 16",
+        "answerNo": "16",
+        "options": 5
+      },
+      {
+        "no": "9〔3〕",
+        "topic": "选择题 · 解答 17",
+        "answerNo": "17",
+        "options": 5
+      },
+      {
+        "no": "10〔1〕",
+        "topic": "选择题 · 解答 18",
+        "answerNo": "18",
+        "options": 5
+      },
+      {
+        "no": "10〔2〕",
+        "topic": "选择题 · 解答 19",
+        "answerNo": "19",
+        "options": 5
+      },
+      {
+        "no": "11〔1〕",
+        "topic": "选择题 · 解答 20",
+        "answerNo": "20",
+        "options": 5
+      },
+      {
+        "no": "11〔2〕",
+        "topic": "选择题 · 解答 21",
+        "answerNo": "21",
+        "options": 5
+      },
+      {
+        "no": "11〔3〕",
+        "topic": "选择题 · 解答 22",
+        "answerNo": "22",
+        "options": 5
+      },
+      {
+        "no": "12〔1〕",
+        "topic": "选择题 · 解答 23",
+        "answerNo": "23",
+        "options": 5
+      },
+      {
+        "no": "12〔2〕",
+        "topic": "选择题 · 解答 24",
+        "answerNo": "24",
+        "options": 5
+      },
+      {
+        "no": "13〔1〕",
+        "topic": "公式题 · 記述 8",
+        "answerNo": "記述8"
+      },
+      {
+        "no": "13〔2〕",
+        "topic": "说明题 · 記述 9",
+        "answerNo": "記述9"
+      },
+      {
+        "no": "13〔3〕",
+        "topic": "说明题 · 記述 10",
+        "answerNo": "記述10"
+      }
+    ],
+    "access": "owned",
+    "archive": "ans2018j_grade1semi.pdf",
+    "verifiedAt": "2026-12-19"
+  },
+  {
+    "id": "extra-202511-0",
+    "stage": "extra",
+    "kind": "past",
+    "title": "統計検定1級 · 統計数理（2025年11月）",
+    "issuer": "一般財団法人統計質保証推進協会",
+    "url": "https://www.toukei-kentei.jp/hubfs/files/40.information/past/pbt/202511grade1suri.pdf",
+    "answerUrl": "https://www.toukei-kentei.jp/hubfs/files/40.information/past/pbt/ans2025n_grade1suri_2.pdf",
+    "sourceUrl": "https://www.toukei-kentei.jp/preparation/kakomon/",
+    "note": "1 级进阶选练，独立于 2 级和準 1 级。请按原卷要求从 5 题中选 3 题。对照官方参考解答自评。",
+    "access": "free",
+    "items": [
+      {
+        "no": "1",
+        "topic": "統計数理 · 记述题",
+        "page": 4,
+        "answerPage": 1
+      },
+      {
+        "no": "2",
+        "topic": "統計数理 · 记述题",
+        "page": 6,
+        "answerPage": 1
+      },
+      {
+        "no": "3",
+        "topic": "統計数理 · 记述题",
+        "page": 8,
+        "answerPage": 1
+      },
+      {
+        "no": "4",
+        "topic": "統計数理 · 记述题",
+        "page": 10,
+        "answerPage": 2
+      },
+      {
+        "no": "5",
+        "topic": "統計数理 · 记述题",
+        "page": 12,
+        "answerPage": 2
+      }
+    ],
+    "verifiedAt": "2026-12-19"
+  },
+  {
+    "id": "extra-202511-1",
+    "stage": "extra",
+    "kind": "past",
+    "title": "統計検定1級 · 統計応用 · 人文科学（2025年11月）",
+    "issuer": "一般財団法人統計質保証推進協会",
+    "url": "https://www.toukei-kentei.jp/hubfs/files/40.information/past/pbt/202511grade1ouyo.pdf",
+    "answerUrl": "https://www.toukei-kentei.jp/hubfs/files/40.information/past/pbt/ans2025n_grade1ouyo_3.pdf",
+    "sourceUrl": "https://www.toukei-kentei.jp/preparation/kakomon/",
+    "note": "1 级进阶选练，独立于 2 级和準 1 级。请按原卷要求从 5 题中选 3 题。对照官方参考解答自评。应用卷各领域有共用题。",
+    "access": "free",
+    "items": [
+      {
+        "no": "1",
+        "topic": "人文科学 · 记述题",
+        "page": 4,
+        "answerPage": 1
+      },
+      {
+        "no": "2",
+        "topic": "人文科学 · 记述题",
+        "page": 6,
+        "answerPage": 1
+      },
+      {
+        "no": "3",
+        "topic": "人文科学 · 记述题",
+        "page": 8,
+        "answerPage": 1
+      },
+      {
+        "no": "4",
+        "topic": "人文科学 · 记述题",
+        "page": 10,
+        "answerPage": 1
+      },
+      {
+        "no": "5",
+        "topic": "人文科学 · 记述题",
+        "page": 12,
+        "answerPage": 2
+      }
+    ],
+    "verifiedAt": "2026-12-19"
+  },
+  {
+    "id": "extra-202511-2",
+    "stage": "extra",
+    "kind": "past",
+    "title": "統計検定1級 · 統計応用 · 社会科学（2025年11月）",
+    "issuer": "一般財団法人統計質保証推進協会",
+    "url": "https://www.toukei-kentei.jp/hubfs/files/40.information/past/pbt/202511grade1ouyo.pdf",
+    "answerUrl": "https://www.toukei-kentei.jp/hubfs/files/40.information/past/pbt/ans2025n_grade1ouyo_3.pdf",
+    "sourceUrl": "https://www.toukei-kentei.jp/preparation/kakomon/",
+    "note": "1 级进阶选练，独立于 2 级和準 1 级。请按原卷要求从 5 题中选 3 题。对照官方参考解答自评。应用卷各领域有共用题。",
+    "access": "free",
+    "items": [
+      {
+        "no": "1",
+        "topic": "社会科学 · 记述题",
+        "page": 16,
+        "answerPage": 3
+      },
+      {
+        "no": "2",
+        "topic": "社会科学 · 记述题",
+        "page": 18,
+        "answerPage": 3
+      },
+      {
+        "no": "3",
+        "topic": "社会科学 · 记述题",
+        "page": 20,
+        "answerPage": 3
+      },
+      {
+        "no": "4",
+        "topic": "社会科学 · 记述题",
+        "page": 22,
+        "answerPage": 3
+      },
+      {
+        "no": "5",
+        "topic": "社会科学 · 记述题",
+        "page": 24,
+        "answerPage": 4
+      }
+    ],
+    "verifiedAt": "2026-12-19"
+  },
+  {
+    "id": "extra-202511-3",
+    "stage": "extra",
+    "kind": "past",
+    "title": "統計検定1級 · 統計応用 · 理工学（2025年11月）",
+    "issuer": "一般財団法人統計質保証推進協会",
+    "url": "https://www.toukei-kentei.jp/hubfs/files/40.information/past/pbt/202511grade1ouyo.pdf",
+    "answerUrl": "https://www.toukei-kentei.jp/hubfs/files/40.information/past/pbt/ans2025n_grade1ouyo_3.pdf",
+    "sourceUrl": "https://www.toukei-kentei.jp/preparation/kakomon/",
+    "note": "1 级进阶选练，独立于 2 级和準 1 级。请按原卷要求从 5 题中选 3 题。对照官方参考解答自评。应用卷各领域有共用题。",
+    "access": "free",
+    "items": [
+      {
+        "no": "1",
+        "topic": "理工学 · 记述题",
+        "page": 28,
+        "answerPage": 5
+      },
+      {
+        "no": "2",
+        "topic": "理工学 · 记述题",
+        "page": 30,
+        "answerPage": 5
+      },
+      {
+        "no": "3",
+        "topic": "理工学 · 记述题",
+        "page": 32,
+        "answerPage": 5
+      },
+      {
+        "no": "4",
+        "topic": "理工学 · 记述题",
+        "page": 34,
+        "answerPage": 5
+      },
+      {
+        "no": "5",
+        "topic": "理工学 · 记述题",
+        "page": 36,
+        "answerPage": 6
+      }
+    ],
+    "verifiedAt": "2026-12-19"
+  },
+  {
+    "id": "extra-202511-4",
+    "stage": "extra",
+    "kind": "past",
+    "title": "統計検定1級 · 統計応用 · 医薬生物学（2025年11月）",
+    "issuer": "一般財団法人統計質保証推進協会",
+    "url": "https://www.toukei-kentei.jp/hubfs/files/40.information/past/pbt/202511grade1ouyo.pdf",
+    "answerUrl": "https://www.toukei-kentei.jp/hubfs/files/40.information/past/pbt/ans2025n_grade1ouyo_3.pdf",
+    "sourceUrl": "https://www.toukei-kentei.jp/preparation/kakomon/",
+    "note": "1 级进阶选练，独立于 2 级和準 1 级。请按原卷要求从 5 题中选 3 题。对照官方参考解答自评。应用卷各领域有共用题。",
+    "access": "free",
+    "items": [
+      {
+        "no": "1",
+        "topic": "医薬生物学 · 记述题",
+        "page": 40,
+        "answerPage": 7
+      },
+      {
+        "no": "2",
+        "topic": "医薬生物学 · 记述题",
+        "page": 42,
+        "answerPage": 7
+      },
+      {
+        "no": "3",
+        "topic": "医薬生物学 · 记述题",
+        "page": 44,
+        "answerPage": 7
+      },
+      {
+        "no": "4",
+        "topic": "医薬生物学 · 记述题",
+        "page": 46,
+        "answerPage": 8
+      },
+      {
+        "no": "5",
+        "topic": "医薬生物学 · 记述题",
+        "page": 48,
+        "answerPage": 8
+      }
+    ],
+    "verifiedAt": "2026-12-19"
+  },
+  {
+    "id": "base-book-cbt",
+    "stage": "base",
+    "kind": "book",
+    "title": "2級 公式問題集［CBT対応版］",
+    "url": "https://books.jitsumu.co.jp/book/b614221.html",
+    "sourceUrl": "https://www.toukei-kentei.jp/preparation/books/",
+    "note": "2023年1月出版，ISBN 9784788920477。付费，出版社有「試し読み」。收按 CBT 范围和形式编写的分项练习、解析与模拟测试。考方未公开 CBT 实考原题。",
+    "issuer": "実務教育出版",
+    "items": [],
+    "verifiedAt": "2026-12-19",
+    "access": "reference"
+  },
+  {
+    "id": "base-book-pbt-2018-2021",
+    "stage": "base",
+    "kind": "book",
+    "title": "2級 公式問題集［2018～2021年］",
+    "url": "https://books.jitsumu.co.jp/book/b590884.html",
+    "sourceUrl": "https://www.toukei-kentei.jp/preparation/books/",
+    "note": "2021年11月出版，ISBN 9784788925557。付费，出版社有「試し読み」。收2018、2019年各6月和11月及2021年6月共5场纸笔真题与解析。2020年停考。",
+    "issuer": "実務教育出版",
+    "items": [],
+    "verifiedAt": "2026-12-19",
+    "access": "reference"
+  },
+  {
+    "id": "base-book-pod-2016-2017",
+    "stage": "base",
+    "kind": "book",
+    "title": "2級 公式問題集［2016～2017年］｜POD",
+    "url": "https://books.jitsumu.co.jp/book/b595717.html",
+    "sourceUrl": "https://www.toukei-kentei.jp/preparation/books/",
+    "note": "2021年11月推出的付费按需印刷版。收2016～2017年4场纸笔考试全部真题。出版社未列本版 ISBN。",
+    "issuer": "実務教育出版",
+    "items": [],
+    "verifiedAt": "2026-12-19",
+    "access": "reference"
+  },
+  {
+    "id": "base-book-pod-2014-2015",
+    "stage": "base",
+    "kind": "book",
+    "title": "2級 公式問題集［2014～2015年］｜POD",
+    "url": "https://books.jitsumu.co.jp/book/b482206.html",
+    "sourceUrl": "https://www.toukei-kentei.jp/preparation/books/",
+    "note": "2019年10月推出的付费按需印刷版。收2014～2015年4场纸笔考试全部真题。出版社未列本版 ISBN。",
+    "issuer": "実務教育出版",
+    "items": [],
+    "verifiedAt": "2026-12-19",
+    "access": "reference"
+  },
+  {
+    "id": "base-book-pod-2011-2013",
+    "stage": "base",
+    "kind": "book",
+    "title": "2級 公式問題集［2011～2013年］｜POD",
+    "url": "https://books.jitsumu.co.jp/book/b370804.html",
+    "sourceUrl": "https://www.toukei-kentei.jp/preparation/books/",
+    "note": "2018年5月推出的付费按需印刷版。收2011～2013年3场纸笔考试全部真题。出版社未列本版 ISBN。",
+    "issuer": "実務教育出版",
+    "items": [],
+    "verifiedAt": "2026-12-19",
+    "access": "reference"
+  },
+  {
+    "id": "research-book-text-2026",
+    "stage": "research",
+    "kind": "book",
+    "title": "統計学実践ワークブック｜増補版",
+    "url": "https://www.gakujutsu.co.jp/product/978-4-7806-1475-6/",
+    "sourceUrl": "https://www.toukei-kentei.jp/preparation/books/",
+    "note": "準1級付费官方教材，2026年8月增补版，ISBN 9784780614756。新增第33章统计因果推断，对应2027年1月起考纲。网站可查目录及勘误，习题见书内。",
+    "issuer": "学術図書出版社",
+    "items": [],
+    "verifiedAt": "2026-12-19",
+    "access": "reference"
+  },
+  {
+    "id": "research-book-text-2020",
+    "stage": "research",
+    "kind": "book",
+    "title": "統計学実践ワークブック｜第1版・正誤表",
+    "url": "https://www.gakujutsu.co.jp/text/isbn978-4-7806-0852-6/",
+    "sourceUrl": "https://www.toukei-kentei.jp/preparation/books/",
+    "note": "2020年5月初版，ISBN 9784780608526。付费教材按知识点编排讲解和例题。链接为出版社按印次提供的免费勘误，未提供整套练习题。",
+    "issuer": "学術図書出版社",
+    "items": [],
+    "verifiedAt": "2026-12-19",
+    "access": "reference"
+  },
+  {
+    "id": "research-book-pbt-2015-2021",
+    "stage": "research",
+    "kind": "book",
+    "title": "準1級 公式問題集［2015～2021年］",
+    "url": "https://books.jitsumu.co.jp/book/b590880.html",
+    "sourceUrl": "https://www.toukei-kentei.jp/preparation/books/",
+    "note": "2021年11月出版，ISBN 9784788925571。付费，出版社有「試し読み」。收2015至2019年和2021年共6场纸笔真题与解析。2020年停考。CBT 实考原题未公开。",
+    "issuer": "実務教育出版",
+    "items": [],
+    "verifiedAt": "2026-12-19",
+    "access": "reference"
+  },
+  {
+    "id": "base-book-preview-55290",
+    "stage": "base",
+    "kind": "book",
+    "title": "試し読み｜2級 CBT対応版 公式問題集",
+    "url": "https://www.yondemill.jp/contents/55290?view=1",
+    "sourceUrl": "https://www.toukei-kentei.jp/preparation/books/",
+    "note": "出版社提供的免费网页试读，ISBN 9784788920477。仅能查看开放页，未确认含完整题目与答案。全书付费，按阅读器规则使用。",
+    "issuer": "実務教育出版",
+    "items": [],
+    "verifiedAt": "2026-12-19",
+    "access": "reference"
+  },
+  {
+    "id": "base-book-preview-49823",
+    "stage": "base",
+    "kind": "book",
+    "title": "試し読み｜2級 2018～2021年 公式問題集",
+    "url": "https://www.yondemill.jp/contents/49823?view=1",
+    "sourceUrl": "https://www.toukei-kentei.jp/preparation/books/",
+    "note": "出版社提供的免费网页试读，ISBN 9784788925557。仅能查看开放页，未确认含完整题目与答案。全书付费，按阅读器规则使用。",
+    "issuer": "実務教育出版",
+    "items": [],
+    "verifiedAt": "2026-12-19",
+    "access": "reference"
+  },
+  {
+    "id": "research-book-preview-49763",
+    "stage": "research",
+    "kind": "book",
+    "title": "試し読み｜準1級 2015～2021年 公式問題集",
+    "url": "https://www.yondemill.jp/contents/49763?view=1",
+    "sourceUrl": "https://www.toukei-kentei.jp/preparation/books/",
+    "note": "出版社提供的免费网页试读，ISBN 9784788925571。仅能查看开放页，未确认含完整题目与答案。全书付费，按阅读器规则使用。",
+    "issuer": "実務教育出版",
+    "items": [],
+    "verifiedAt": "2026-12-19",
+    "access": "reference"
+  },
+  {
+    "id": "base-book-ebook-2018-2021",
+    "stage": "base",
+    "kind": "book",
+    "title": "2級 公式問題集［2018～2021年］｜電子版",
+    "url": "https://books.jitsumu.co.jp/book/b10169910.html",
+    "sourceUrl": "https://www.toukei-kentei.jp/preparation/books/",
+    "note": "2026年5月发行的付费电子书，收2018～2021年共5场纸笔真题和解析。与其他版本按年份重叠。考方书目未列电子版 ISBN。",
+    "issuer": "実務教育出版",
+    "items": [],
+    "verifiedAt": "2026-12-19",
+    "access": "reference"
+  },
+  {
+    "id": "base-book-ebook-2017-2019",
+    "stage": "base",
+    "kind": "book",
+    "title": "2級 公式問題集［2017～2019年］｜電子版",
+    "url": "https://books.jitsumu.co.jp/book/b10144109.html",
+    "sourceUrl": "https://www.toukei-kentei.jp/preparation/books/",
+    "note": "2025年8月发行的付费电子书，收2017～2019年共6场纸笔真题和解析。与其他版本按年份重叠。考方书目未列电子版 ISBN。",
+    "issuer": "実務教育出版",
+    "items": [],
+    "verifiedAt": "2026-12-19",
+    "access": "reference"
+  },
+  {
+    "id": "base-book-ebook-2016-2018",
+    "stage": "base",
+    "kind": "book",
+    "title": "2級 公式問題集［2016～2018年］｜電子版",
+    "url": "https://books.jitsumu.co.jp/book/b10144105.html",
+    "sourceUrl": "https://www.toukei-kentei.jp/preparation/books/",
+    "note": "2025年8月发行的付费电子书，收2016～2018年共6场纸笔真题和解析。与其他版本按年份重叠。考方书目未列电子版 ISBN。",
+    "issuer": "実務教育出版",
+    "items": [],
+    "verifiedAt": "2026-12-19",
+    "access": "reference"
+  },
+  {
+    "id": "base-book-ebook-2015-2017",
+    "stage": "base",
+    "kind": "book",
+    "title": "2級 公式問題集［2015～2017年］｜電子版",
+    "url": "https://books.jitsumu.co.jp/book/b636871.html",
+    "sourceUrl": "https://www.toukei-kentei.jp/preparation/books/",
+    "note": "2023年11月发行的付费电子书，收2015～2017年共6场纸笔真题和解析。与其他版本按年份重叠。考方书目未列电子版 ISBN。",
+    "issuer": "実務教育出版",
+    "items": [],
+    "verifiedAt": "2026-12-19",
+    "access": "reference"
+  },
+  {
+    "id": "base-book-ebook-2014-2016",
+    "stage": "base",
+    "kind": "book",
+    "title": "2級 公式問題集［2014～2016年］｜電子版",
+    "url": "https://books.jitsumu.co.jp/book/b636870.html",
+    "sourceUrl": "https://www.toukei-kentei.jp/preparation/books/",
+    "note": "2023年11月发行的付费电子书，收2014～2016年共6场纸笔真题和解析。与其他版本按年份重叠。考方书目未列电子版 ISBN。",
+    "issuer": "実務教育出版",
+    "items": [],
+    "verifiedAt": "2026-12-19",
+    "access": "reference"
+  },
+  {
+    "id": "base-book-ebook-2013-2015",
+    "stage": "base",
+    "kind": "book",
+    "title": "2級 公式問題集［2013～2015年］｜電子版",
+    "url": "https://books.jitsumu.co.jp/book/b636869.html",
+    "sourceUrl": "https://www.toukei-kentei.jp/preparation/books/",
+    "note": "2023年11月发行的付费电子书，收2013～2015年共5场纸笔真题和解析。与其他版本按年份重叠。考方书目未列电子版 ISBN。",
+    "issuer": "実務教育出版",
+    "items": [],
+    "verifiedAt": "2026-12-19",
+    "access": "reference"
+  },
+  {
+    "id": "base-book-ebook-2012-2014",
+    "stage": "base",
+    "kind": "book",
+    "title": "2級 公式問題集［2012～2014年］｜電子版",
+    "url": "https://books.jitsumu.co.jp/book/b636868.html",
+    "sourceUrl": "https://www.toukei-kentei.jp/preparation/books/",
+    "note": "2023年11月发行的付费电子书，收2012～2014年共4场纸笔真题和解析。另收準1級开考前公布的例题与解说。考方书目未列电子版 ISBN。",
+    "issuer": "実務教育出版",
+    "items": [],
+    "verifiedAt": "2026-12-19",
+    "access": "reference"
+  },
+  {
+    "id": "base-book-ebook-2011-2013",
+    "stage": "base",
+    "kind": "book",
+    "title": "2級 公式問題集［2011～2013年］｜電子版",
+    "url": "https://books.jitsumu.co.jp/book/b636867.html",
+    "sourceUrl": "https://www.toukei-kentei.jp/preparation/books/",
+    "note": "2023年11月发行的付费电子书，收2011～2013年共3场纸笔真题和解析。与其他版本按年份重叠。考方书目未列电子版 ISBN。",
+    "issuer": "実務教育出版",
+    "items": [],
+    "verifiedAt": "2026-12-19",
+    "access": "reference"
+  },
+  {
+    "id": "research-book-ebook-2018-2019",
+    "stage": "research",
+    "kind": "book",
+    "title": "1級・準1級 公式問題集［2018～2019年］｜電子版",
+    "url": "https://books.jitsumu.co.jp/book/b635594.html",
+    "sourceUrl": "https://www.toukei-kentei.jp/preparation/books/",
+    "note": "2023年10月发行的付费合订电子书，收1級与準1級纸笔真题和解析。準1級部分含2018～2019年2场。与準1級六场合订本重叠。考方书目未列电子版 ISBN。",
+    "issuer": "実務教育出版",
+    "items": [],
+    "verifiedAt": "2026-12-19",
+    "access": "reference"
+  },
+  {
+    "id": "research-book-ebook-2016-2017",
+    "stage": "research",
+    "kind": "book",
+    "title": "1級・準1級 公式問題集［2016～2017年］｜電子版",
+    "url": "https://books.jitsumu.co.jp/book/b635593.html",
+    "sourceUrl": "https://www.toukei-kentei.jp/preparation/books/",
+    "note": "2023年10月发行的付费合订电子书，收1級与準1級纸笔真题和解析。準1級部分含2016～2017年2场。与準1級六场合订本重叠。考方书目未列电子版 ISBN。",
+    "issuer": "実務教育出版",
+    "items": [],
+    "verifiedAt": "2026-12-19",
+    "access": "reference"
+  },
+  {
+    "id": "research-book-ebook-2014-2015",
+    "stage": "research",
+    "kind": "book",
+    "title": "1級・準1級 公式問題集［2014～2015年］｜電子版",
+    "url": "https://books.jitsumu.co.jp/book/b635592.html",
+    "sourceUrl": "https://www.toukei-kentei.jp/preparation/books/",
+    "note": "2023年10月发行的付费合订电子书，收1級与準1級纸笔真题和解析。準1級从2015年开考，本卷仅含2015年1场。与準1級六场合订本重叠。考方书目未列电子版 ISBN。",
+    "issuer": "実務教育出版",
+    "items": [],
+    "verifiedAt": "2026-12-19",
+    "access": "reference"
+  },
+  {
+    "id": "base-sample-cbt-ui-1",
+    "stage": "base",
+    "kind": "screen",
+    "title": "2級 CBT 解答方法の例1｜单选按钮",
+    "url": "https://www.toukei-kentei.jp/hubfs/files/grade/grade234_screenImage.jpg",
+    "sourceUrl": "https://www.toukei-kentei.jp/grade/grade2/",
+    "note": "考方免费公开的作答界面示例图，演示单选按钮。无配套答案，不能据此认定为实考试题。请在原站查看，勿自行转载。",
+    "issuer": "統計質保証推進協会",
+    "items": [],
+    "verifiedAt": "2026-12-19",
+    "access": "reference"
+  },
+  {
+    "id": "base-sample-cbt-ui-2",
+    "stage": "base",
+    "kind": "screen",
+    "title": "2級 CBT 解答方法の例2｜输入答案编号",
+    "url": "https://www.toukei-kentei.jp/hubfs/files/grade/grade2_screenImage2.jpg",
+    "sourceUrl": "https://www.toukei-kentei.jp/grade/grade2/",
+    "note": "考方免费公开的作答界面示例图，演示输入答案编号。无配套答案，不能据此认定为实考试题。请在原站查看，勿自行转载。",
+    "issuer": "統計質保証推進協会",
+    "items": [],
+    "verifiedAt": "2026-12-19",
+    "access": "reference"
+  },
+  {
+    "id": "career-drills-v2",
+    "stage": "career",
+    "kind": "book",
+    "title": "徹底攻略データサイエンティスト検定問題集［リテラシーレベル］対応 第2版",
+    "url": "https://impress.tameshiyo.me/9784295021353",
+    "sourceUrl": "https://book.impress.co.jp/books/1124101081",
+    "note": "出版社在线试读，需浏览器启用 JavaScript。2025年修订版，按技能清单 v5 编写，适合补充练习。",
+    "issuer": "インプレス",
+    "items": [],
+    "verifiedAt": "2026-12-19",
+    "access": "reference"
+  },
+  {
+    "id": "career-drills-v1",
+    "stage": "career",
+    "kind": "book",
+    "title": "徹底攻略データサイエンティスト検定問題集［リテラシーレベル］対応",
+    "url": "https://book.impress.co.jp/books/1121101053",
+    "sourceUrl": "https://www.datascientist.or.jp/dscertification/preparation/",
+    "note": "协会监修的2022年版习题集，对应旧版技能清单 v4。出版社页面的「試し読み」可查看部分内容。",
+    "issuer": "インプレス",
+    "items": [],
+    "verifiedAt": "2026-12-19",
+    "access": "reference"
+  },
+  {
+    "id": "ml-ds-advanced-workbook",
+    "stage": "ml",
+    "kind": "book",
+    "title": "統計検定 データサイエンス発展対応 データサイエンス発展演習",
+    "url": "https://www.tokyo-tosho.co.jp/02429/",
+    "sourceUrl": "https://www.toukei-kentei.jp/preparation/books/",
+    "note": "日本统计学会编写的官方教材。以例题为主，第8章为模拟试卷。链接提供目录与书籍介绍，勘误表见考试官网。",
+    "issuer": "東京図書",
+    "items": [],
+    "verifiedAt": "2026-12-19",
+    "access": "reference"
+  }
+]

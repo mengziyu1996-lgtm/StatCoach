@@ -20,7 +20,7 @@ export function call(path,data={},signal){
     const timer=setTimeout(()=>{
       queue.delete(id);channel.postMessage({id,path:'cancel'});
       reject(new Error('响应超时，请重试。'));
-    },['tutor','generate'].includes(path)?325000:30000);
+    },['tutor','generate','verify'].includes(path)?325000:30000);
     const cleanup=()=>{clearTimeout(timer);signal?.removeEventListener('abort',abort);};
     const abort=()=>{channel.postMessage({id,path:'cancel'});};
     signal?.addEventListener('abort',abort,{once:true});

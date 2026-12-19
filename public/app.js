@@ -1,5 +1,6 @@
 import {call} from './bridge.js';
 import {icon} from './icons.js';
+import {materialShelf} from './materials.js';
 const $=s=>document.querySelector(s), app=$('#app'), panel=$('#panel');
 const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const btn=(action,content,cls='',attr='')=>`<button class="${cls}" data-action="${action}" ${attr}>${content}</button>`;
@@ -13,6 +14,7 @@ const quick=['给我一点思路','解释题中术语','举个类似例子'];
 const details=['分步讲解这道题','其他选项错在哪？','在论文中怎么用？'];
 const weekdays='一二三四五六日';
 let v,page='practice',selection,toastHandle,month,activity,dialogId,draft='',panelData,modelInfo,bookFilter='all';
+const shelf=materialShelf({esc,btn,toast,draw:()=>{if(page==='materials')render();},refresh:()=>update('boot')});
 function toast(message){
   clearTimeout(toastHandle);
   $('#toast').textContent=message;$('#toast').hidden=false;
@@ -22,7 +24,7 @@ function dayKey(d){return `${d.getFullYear()}-${String(d.getMonth()+1).padStart(
 const dayDate=day=>new Date(day+'T12:00:00');
 function head(){
   const wrong=v.book.filter(x=>x.wrong).length;
-  $('#nav').innerHTML=[['practice','play','练习台'],['wrong','wrong','错题本'],['star','star','收藏'],['stats','stats','学习记录']].map(([key,i,title])=>btn(key,icon(i,17)+title+(key==='wrong'&&wrong?`<small>${wrong}</small>`:''),page===key?'active':'')).join('');
+  $('#nav').innerHTML=[['practice','play','练习台'],['materials','shelf','真题教材'],['wrong','wrong','错题本'],['star','star','收藏'],['stats','stats','学习记录']].map(([key,i,title])=>btn(key,icon(i,17)+title+(key==='wrong'&&wrong?`<small>${wrong}</small>`:''),page===key?'active':'')).join('');
   const {route,models}=v.prefs;
   $('#tools').innerHTML=btn('models',icon('model',17)+`<span>模型 · ${esc(models[route]||shortModel[route])}</span>`+icon('down',14),'modelBtn',`title="选择模型和查看额度"`)+btn('daily',icon('calendar',17)+(v.daily.checked?'已打卡':'打卡'),'outline');
 }
@@ -64,12 +66,13 @@ function tutor(){
   return `<section class="card tutor">
     <div class="line"><h3>${icon('magic',20)}AI 助教</h3>${btn('models',esc(shortModel[v.prefs.route])+icon('down',13),'tag')}</div>
     ${log?`<div class="chat">${log}</div>`:`<p class="description">${answered?'想知道为什么？可以从某一步开始问。':'卡住了？交卷前只给思路和提示。'}</p>`}
-    <div class="suggestions">${suggestions.slice(0,log?1:3).map(t=>btn('ask',esc(t),'chip',`data-text="${esc(t)}"`)).join('')}</div>
+    <div class="suggestions">${answered?btn('verify','独立复核','chip','title="使用所选模型重新解题，不提供答案或聊天记录"'):''}${suggestions.slice(0,log?1:3).map(t=>btn('ask',esc(t),'chip',`data-text="${esc(t)}"`)).join('')}</div>
     <div class="composer"><textarea rows="2" maxlength="900" id="ask" placeholder="问问这道题…" aria-label="追问助教">${esc(draft)}</textarea>${btn('ask',icon('send',18),'send','title="发送追问"')}</div>
     ${btn('generate',icon('reload',16)+'AI 出一道同类题','outline variation')}
     </section>`;
 }
 function choiceText(raw){
+  if(v.question.family==='ml-s22'&&/^[ABCD]$/.test(raw))return (v.prefs.lang==='ja'?'クラス ':'类别 ')+raw;
   const pair=raw.split(/\s+／\s+/);
   if(pair.length!==2)return esc(raw);
   return v.prefs.lang==='both'?`${esc(pair[0])}<small>${esc(pair[1])}</small>`:esc(pair[v.prefs.lang==='ja'?0:1]);
@@ -84,7 +87,7 @@ function question(){
       'choice '+state,`data-i="${i}" ${disabled(done)} aria-pressed="${selected}"`);
   }).join('');
   const count=v.stats[q.stage];
-  const mark=q.provider?`AI 生成 · ${esc(q.model)} · 请复核`:`${esc(v.tracks[q.stage].name)}　·　${q.family?'计算变式':'独立题'} #${esc(q.id.split('-').at(-1))}　·　已练 ${count.done} / ${count.total}`;
+  const mark=q.provider?`AI 生成 · ${esc(q.model)} · 请复核`:`${esc(v.tracks[q.stage].name)}　·　自编${q.family?'计算变式':'独立题'} #${esc(q.id.split('-').at(-1))}　·　已练 ${count.done} / ${count.total}`;
   return `<section class="card question">
     <div class="qtop"><div>${btn('filter',icon('adjust',16)+modes[s.mode]+icon('down',14),'drop')}
     <span class="sep"></span><span class="topic">${esc(q.topic)}</span><span class="level l${q.level}">${levels[q.level]}</span></div>
@@ -132,7 +135,8 @@ function library(){
     </div></div>`;
 }
 function render(){
-  head(); app.innerHTML=page==='practice'?practice():library();
+  head(); app.innerHTML=page==='practice'?practice():page==='materials'?shelf.render():library();
+  if(page==='materials')shelf.restore();
   const chat=$('.chat');if(chat)chat.scrollTop=chat.scrollHeight;
 }
 function modal(key,title,html,wide=false){
@@ -233,7 +237,7 @@ async function runAI(path,text){
   try{
     await update(path,{text,token:v.session.token},activity.signal);
     draft='';render();
-    if(path==='tutor')$('.chat')?.scrollIntoView({block:'nearest'});
+    if(path!=='generate')$('.chat')?.scrollIntoView({block:'nearest'});
     if(v.ai?.skipped?.length)toast('已切换到 '+shortModel[v.ai.provider]);
   }catch(e){
     if(dialogId==='busy')closeModal();
@@ -247,6 +251,15 @@ async function act(action,el){
   const token=v.session.token, done=v.session.pick!==undefined;
   const d=el?.dataset||{};
   const reset={mode:'mixed',topic:'',level:0};
+  if(action==='materials'){
+    await shelf.load(v.prefs.stage);page='materials';window.scrollTo(0,0);
+    return update('boot');
+  }
+  if(action.startsWith('ref-')){
+    if(action==='ref-check')return shelf.check(true);
+    changing=true;
+    try{return await shelf.act(action.slice(4),d.ref);}finally{changing=false;}
+  }
   if(['practice','wrong','star','stats'].includes(action)){
     page=action;bookFilter='all';window.scrollTo(0,0);
     return update('boot');
@@ -275,6 +288,7 @@ async function act(action,el){
     return runAI('tutor',text);
   }
   if(action==='generate')return runAI('generate');
+  if(action==='verify'&&done)return runAI('verify');
   changing=true;
   try{
     switch(action){
@@ -335,10 +349,12 @@ document.addEventListener('change',e=>{
   }
 });
 document.addEventListener('input',e=>{
+  if(e.target.id==='refNumber')shelf.input(e.target);
   if(e.target.id==='ask')draft=e.target.value;
   if(e.target.id.startsWith('custom-'))selectProvider(e.target.id.slice(7));
 });
 document.addEventListener('keydown',e=>{
+  if(!panel.open&&e.target.id==='refNumber'&&e.key==='Enter'&&!e.isComposing&&e.target.value.trim())return go('ref-grade');
   if(panel.open||page!=='practice'||e.isComposing||e.ctrlKey||e.altKey||e.metaKey||e.repeat)return;
   if(e.target.id==='ask'&&e.key==='Enter'&&!e.shiftKey){e.preventDefault();go('ask');return;}
   if(['INPUT','SELECT','TEXTAREA'].includes(e.target.tagName)||!v)return;
@@ -350,10 +366,10 @@ document.addEventListener('keydown',e=>{
   }
 });
 window.addEventListener('focus',()=>{
-  if(v&&!panel.open&&!changing&&!activity)update('boot').catch(showError);
+  if(v&&page!=='materials'&&!panel.open&&!changing&&!activity)update('boot').catch(showError);
 });
 setInterval(()=>{
   if(v&&!panel.open&&!changing&&!activity&&v.today!==dayKey(new Date()))update('boot').catch(showError);
 },30000);
-update('boot').catch(e=>app.textContent=e.message);
+update('boot').then(()=>{if(v.weeklyDue)shelf.check().catch(showError);}).catch(e=>app.textContent=e.message);
 

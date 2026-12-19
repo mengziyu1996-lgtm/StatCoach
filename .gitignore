@@ -5,6 +5,8 @@ node_modules/
 *.log
 *.tmp
 progress.json*
+official-keys*.json
+*.pdf
 progress/
 TestProfile/
 work/

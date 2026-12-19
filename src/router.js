@@ -134,6 +134,8 @@ export function createCoach({
     if (!tools.gemini && req.models.gemini) validateModelId('agy', req.models.gemini);
     const { pools } = await cliStatus();
     const order = rank(pools, req.route);
+    if(req.mode==='verify'&&req.route==='auto'&&req.author)
+      order.sort((a,b)=>Number(a===req.author)-Number(b===req.author));
     if (!order.length) {
       const reasons = pools
         .filter((p) => req.route === 'auto' || req.route === p.id)
